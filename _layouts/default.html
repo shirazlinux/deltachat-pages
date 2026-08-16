@@ -31,13 +31,15 @@
 
 <header>
 <nav dir="rtl">
-<ul dir="rtl">
-<li class="brand"><a href="index.html"><img src="/assets/logos/delta-chat.svg" width="32" height="32" alt="" /><span class="brand-name">دلتاچت</span></a></li>
+<div class="nav-inner">
+<a class="brand" href="index.html"><img src="/assets/logos/delta-chat.svg" width="28" height="28" alt="" /><span class="brand-name">دلتاچت</span></a>
+<ul>
 <li><a href="download.html">{%if tx.menu.download != ""%}{{ tx.menu.download }}{%else%}{{ txEn.menu.download }}{%endif%}</a></li>
 <li><a href="blog.html">{%if tx.menu.blog != ""%}{{ tx.menu.blog }}{%else%}{{ txEn.menu.blog }}{%endif%}</a></li>
 <li><a href="contribute.html">{%if tx.menu.contribute != ""%}{{ tx.menu.contribute }}{%else%}{{ txEn.menu.contribute }}{%endif%}</a></li>
 <li><a href="help.html">{%if tx.menu.help != ""%}{{ tx.menu.help }}{%else%}{{ txEn.menu.help }}{%endif%}</a></li>
 </ul>
+</div>
 </nav>
 </header>
 

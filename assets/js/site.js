@@ -86,9 +86,12 @@
     var file = (location.pathname.split("/").pop() || "index.html");
     if (!file || file === "/") file = "index.html";
     document.querySelectorAll("nav a[href]").forEach(function (a) {
+      if (a.classList.contains("brand")) {
+        a.removeAttribute("aria-current");
+        return;
+      }
       var href = (a.getAttribute("href") || "").split("/").pop();
-      var isHome = file === "index.html" && (href === "" || href === "index.html");
-      if (href === file || isHome) {
+      if (href === file) {
         a.setAttribute("aria-current", "page");
       } else {
         a.removeAttribute("aria-current");
