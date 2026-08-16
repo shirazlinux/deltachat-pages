@@ -833,8 +833,21 @@ html[dir="rtl"] .toc {
     margin-inline: 0;
 }
 
+.contribute-page .cards {
+    grid-template-columns: repeat(2, 1fr);
+}
+
 .contribute-page .cards-tight {
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    grid-template-columns: repeat(2, 1fr);
+}
+
+@media (min-width: 880px) {
+    .contribute-page .cards {
+        grid-template-columns: repeat(4, 1fr);
+    }
+    .contribute-page .cards-tight {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
 
 .contribute-page .card p:last-child {
