@@ -171,15 +171,16 @@ html[dir="rtl"] {
     }
 
     /*
-     * Full reverse of the previous RTL nav row.
-     * Left → right: خانه، دانلود، وبلاگ، مشارکت، راهنما، انجمن، لوگو
+     * Persian header: read right → left.
+     * Right edge: logo, then خانه، دانلود، وبلاگ، مشارکت، راهنما، انجمن
      */
     nav {
-        direction: ltr;
+        direction: rtl !important;
         text-align: center;
     }
 
     nav ul {
+        direction: rtl !important;
         display: flex;
         flex-direction: row;
         align-items: center;
