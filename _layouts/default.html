@@ -32,8 +32,7 @@
 <header>
 <nav dir="rtl">
 <ul dir="rtl">
-<li aria-hidden="true"><a href="index.html"><img src="/assets/logos/delta-chat.svg" width="32" height="32" alt="" /><span class="brand-name">دلتاچت</span></a></li>
-<li><a href="index.html">{%if tx.menu.home != ""%}{{ tx.menu.home }}{%else%}{{ txEn.menu.home }}{%endif%}</a></li>
+<li class="brand"><a href="index.html"><img src="/assets/logos/delta-chat.svg" width="32" height="32" alt="" /><span class="brand-name">دلتاچت</span></a></li>
 <li><a href="download.html">{%if tx.menu.download != ""%}{{ tx.menu.download }}{%else%}{{ txEn.menu.download }}{%endif%}</a></li>
 <li><a href="blog.html">{%if tx.menu.blog != ""%}{{ tx.menu.blog }}{%else%}{{ txEn.menu.blog }}{%endif%}</a></li>
 <li><a href="contribute.html">{%if tx.menu.contribute != ""%}{{ tx.menu.contribute }}{%else%}{{ txEn.menu.contribute }}{%endif%}</a></li>
@@ -47,7 +46,7 @@
 
 {% if page.is_post == true %}
 <h1>{{ page.title }}</h1>
-<p class="blogdate">{{ page.date | date: "%Y/%m/%d" }}{% if page.author %} {% if tx.blog.by != "" %}{{ tx.blog.by }}{% else %}{{ txEn.blog.by }}{% endif %} {{ page.author }}{% endif %}</p>
+<p class="blogdate"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y/%m/%d" }}</time>{% if page.author %} {% if tx.blog.by != "" %}{{ tx.blog.by }}{% else %}{{ txEn.blog.by }}{% endif %} {{ page.author }}{% endif %}</p>
 {% endif %}
 
 {% if page.header != nil and page.header != "" %}
@@ -90,20 +89,7 @@
 </p>
 </footer>
 
-<script>
-(function () {
-    var file = (location.pathname.split("/").pop() || "index.html");
-    if (!file || file === "/") file = "index.html";
-    document.querySelectorAll("nav a[href]").forEach(function (a) {
-        var href = (a.getAttribute("href") || "").split("/").pop();
-        if (href === file || (file === "index.html" && (href === "" || href === "index.html"))) {
-            a.setAttribute("aria-current", "page");
-        } else {
-            a.removeAttribute("aria-current");
-        }
-    });
-})();
-</script>
+<script src="/assets/js/site.js"></script>
 </body>
 
 </html>
