@@ -593,7 +593,7 @@ body.help main > ul:first-of-type > li > ul {
     margin: 0.2rem 0 0;
     padding: 0;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: 1fr;
     gap: 0.15rem 0.8rem;
 }
 
@@ -608,6 +608,13 @@ body.help main > ul:first-of-type > li > ul a {
     color: #176a96;
     font-weight: 500;
     font-size: 0.95rem;
+}
+
+@media (min-width: 760px) {
+    body.help .help-toc ul,
+    body.help main > ul:first-of-type > li > ul {
+        grid-template-columns: 1fr 1fr;
+    }
 }
 
 body.help main > h2 {
