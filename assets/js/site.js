@@ -110,6 +110,9 @@
   if (!file || file === "/" || file === "index.html") {
     document.body.classList.add("home");
   }
+  if (file === "help.html") {
+    document.body.classList.add("help");
+  }
   markCurrentNav();
   convertTimes();
   if (document.readyState === "loading") {

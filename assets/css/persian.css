@@ -552,11 +552,84 @@ html[dir="rtl"] #homepage-heading ~ p {
 }
 
 html[dir="rtl"] #toc,
-html[dir="rtl"] .toc {
-    background: #f3f7f4;
-    border-right: 3px solid var(--dc-green);
-    border-radius: 0 10px 10px 0;
-    padding: 0.8em 1em;
+html[dir="rtl"] .toc,
+html[dir="rtl"] .help-toc,
+body.help main > ul:first-of-type {
+    list-style: none;
+    margin: 0 0 1.6rem;
+    padding: 1rem 1rem 0.85rem;
+    background: #fff;
+    border: 1px solid rgba(54, 78, 89, 0.1);
+    border-radius: 16px;
+}
+
+body.help main > h1 {
+    margin-bottom: 0.6rem;
+}
+
+body.help main > blockquote {
+    margin-bottom: 1.2rem;
+}
+
+body.help .help-toc > li,
+body.help main > ul:first-of-type > li {
+    margin: 0 0 0.85rem;
+    padding: 0.75rem 0.85rem 0.55rem;
+    background: rgba(54, 78, 89, 0.04);
+    border-radius: 12px;
+}
+
+body.help .help-toc > li > a,
+body.help main > ul:first-of-type > li > a {
+    display: inline-block;
+    margin-bottom: 0.35rem;
+    color: var(--dc-ink);
+    font-weight: 700;
+}
+
+body.help .help-toc ul,
+body.help main > ul:first-of-type > li > ul {
+    list-style: none;
+    margin: 0.2rem 0 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 0.15rem 0.8rem;
+}
+
+body.help .help-toc ul li,
+body.help main > ul:first-of-type > li > ul li {
+    margin: 0;
+    padding: 0.15rem 0;
+}
+
+body.help .help-toc ul a,
+body.help main > ul:first-of-type > li > ul a {
+    color: #176a96;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+body.help main > h2 {
+    margin-top: 2.2rem;
+    padding: 0.65rem 0.95rem;
+    background: #fff;
+    border-radius: 12px;
+    border-right: 4px solid var(--dc-green);
+    font-size: 1.25rem;
+}
+
+body.help main > h3 {
+    margin-top: 1.7rem;
+    color: var(--dc-ink);
+    font-size: 1.12rem;
+}
+
+body.help main > p,
+body.help main > ul:not(:first-of-type),
+body.help main > ol {
+    max-width: 48rem;
+}
 }
 
 /* Motion and modern polish */
