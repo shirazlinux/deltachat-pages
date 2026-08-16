@@ -105,6 +105,24 @@
     });
   }
 
+  function applyTheme(theme) {
+    document.documentElement.setAttribute("data-theme", theme);
+    try { localStorage.setItem("dc-theme", theme); } catch (e) {}
+    var btn = document.querySelector(".theme-toggle");
+    if (btn) btn.textContent = theme === "dark" ? "روز" : "شب";
+  }
+  var saved;
+  try { saved = localStorage.getItem("dc-theme"); } catch (e) { saved = null; }
+  if (saved !== "light" && saved !== "dark") {
+    saved = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  }
+  applyTheme(saved);
+  document.addEventListener("click", function (ev) {
+    var btn = ev.target.closest(".theme-toggle");
+    if (!btn) return;
+    applyTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark");
+  });
+
   document.documentElement.classList.add("js");
   var file = (location.pathname.split("/").pop() || "index.html");
   if (!file || file === "/" || file === "index.html") {

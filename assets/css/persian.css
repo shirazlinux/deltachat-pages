@@ -41,6 +41,26 @@
     --ir-saffron: #c9a227;
     --ir-text: #243036;
     --ir-muted: #5c6770;
+    --card: #ffffff;
+    --line: rgba(54, 78, 89, 0.1);
+    --chip: rgba(54, 78, 89, 0.05);
+}
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+    --dc-ink: #d7e3e7;
+    --dc-slate: #8aa0a8;
+    --dc-mist: #6d828a;
+    --dc-green: #3dcc7a;
+    --dc-link: #7ec8e3;
+    --ir-paper: #10161a;
+    --ir-cream: #171e23;
+    --ir-saffron: #e0b84a;
+    --ir-text: #e8eef0;
+    --ir-muted: #9aabae;
+    --card: #1c262b;
+    --line: rgba(255, 255, 255, 0.08);
+    --chip: rgba(255, 255, 255, 0.06);
 }
 
 html[dir="rtl"] body,
@@ -1035,4 +1055,109 @@ html[dir="rtl"] .toc {
         animation: none !important;
         transition: none !important;
     }
+}
+
+.theme-toggle {
+    flex-shrink: 0;
+    margin-right: auto;
+    border: 1px solid var(--line);
+    background: var(--chip);
+    color: var(--dc-ink);
+    font-family: "Vazirmatn", Tahoma, sans-serif;
+    font-weight: 700;
+    font-size: 0.88rem;
+    border-radius: 999px;
+    padding: 0.42rem 0.9rem;
+    cursor: pointer;
+}
+
+html[data-theme="dark"] header nav {
+    background: rgba(16, 22, 26, 0.92);
+    border-bottom-color: var(--line);
+}
+
+html[data-theme="dark"] header nav ul,
+html[data-theme="dark"] .footer-nav {
+    background: var(--chip);
+}
+
+html[data-theme="dark"] header nav li a,
+html[data-theme="dark"] header nav a.brand,
+html[data-theme="dark"] header nav .brand-name {
+    color: var(--ir-text);
+}
+
+html[data-theme="dark"] header nav li a[aria-current="page"] {
+    background: #2b3c44;
+    color: #fff !important;
+}
+
+html[data-theme="dark"] .post-box,
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .band,
+html[data-theme="dark"] .cta-band,
+html[data-theme="dark"] .iran-panel,
+html[data-theme="dark"] .help-qa,
+html[data-theme="dark"] .help-section > h2,
+html[data-theme="dark"] .help-toc,
+html[data-theme="dark"] .blog-archive,
+html[data-theme="dark"] .download-content div.box,
+html[data-theme="dark"] footer.site-footer,
+html[data-theme="dark"] main {
+    background: var(--card);
+    border-color: var(--line);
+    color: var(--ir-text);
+}
+
+html[data-theme="dark"] body.home main {
+    background: transparent;
+    border-color: transparent;
+    box-shadow: none;
+}
+
+html[data-theme="dark"] body {
+    background:
+        radial-gradient(900px 420px at 110% -8%, rgba(61, 204, 122, 0.08), transparent 58%),
+        radial-gradient(760px 380px at -8% 108%, rgba(224, 184, 74, 0.06), transparent 52%),
+        var(--ir-paper);
+    color: var(--ir-text);
+}
+
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] .post-box h2 a,
+html[data-theme="dark"] .post-box h2 a:visited,
+html[data-theme="dark"] .cta-ghost,
+html[data-theme="dark"] .cta-ghost:visited,
+html[data-theme="dark"] footer a,
+html[data-theme="dark"] footer a:visited,
+html[data-theme="dark"] .footer-nav a,
+html[data-theme="dark"] .footer-nav a:visited,
+html[data-theme="dark"] .socials a,
+html[data-theme="dark"] .socials a:visited {
+    color: var(--ir-text) !important;
+}
+
+html[data-theme="dark"] .cta-ghost {
+    background: var(--card);
+    border-color: var(--dc-ink);
+}
+
+html[data-theme="dark"] a,
+html[data-theme="dark"] a:visited {
+    color: var(--dc-link);
+}
+
+html[data-theme="dark"] .post-excerpt,
+html[data-theme="dark"] .lede,
+html[data-theme="dark"] .blog-lead,
+html[data-theme="dark"] .contribute-note,
+html[data-theme="dark"] .card p {
+    color: var(--ir-muted);
+}
+
+html[data-theme="dark"] .post-more,
+html[data-theme="dark"] .post-more:visited {
+    background: var(--chip);
+    color: var(--ir-text) !important;
 }
