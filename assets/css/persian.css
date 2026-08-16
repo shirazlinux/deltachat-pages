@@ -449,23 +449,9 @@ html[dir="rtl"] .download-content {
     display: block;
 }
 
-html[dir="rtl"] main {
-    animation: rise-in 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+html[dir="rtl"] #recommendation:empty {
+    display: none !important;
 }
-
-@keyframes rise-in {
-    from { opacity: 0; transform: translateY(18px); }
-    to { opacity: 1; transform: none; }
-}
-
-html[dir="rtl"] #homepage-heading ~ p {
-    animation: rise-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-html[dir="rtl"] #homepage-heading ~ p:nth-of-type(1) { animation-delay: 0.05s; }
-html[dir="rtl"] #homepage-heading ~ p:nth-of-type(2) { animation-delay: 0.12s; }
-html[dir="rtl"] #homepage-heading ~ p:nth-of-type(3) { animation-delay: 0.19s; }
-html[dir="rtl"] #homepage-heading ~ p:nth-of-type(4) { animation-delay: 0.26s; }
-html[dir="rtl"] #homepage-heading ~ p:nth-of-type(5) { animation-delay: 0.33s; }
 
 html[dir="rtl"] .cta-button,
 html[dir="rtl"] .cta-button:hover,
@@ -531,11 +517,6 @@ html[dir="rtl"] .download-content div.box {
 
 html[dir="rtl"] footer a {
     transition: color 0.2s ease, transform 0.2s ease;
-}
-
-html[dir="rtl"] .reveal.is-visible {
-    animation: rise-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
-    animation-delay: var(--delay, 0ms);
 }
 
 /* Landing */
@@ -689,13 +670,8 @@ html[dir="rtl"] .toc {
 .cta-band p { max-width: 36rem; margin-inline: auto; }
 
 @media (prefers-reduced-motion: reduce) {
-    html[dir="rtl"] main,
-    html[dir="rtl"] #homepage-heading ~ p,
-    html[dir="rtl"] .reveal,
-    html[dir="rtl"] .reveal.is-visible {
+    html[dir="rtl"] * {
         animation: none !important;
         transition: none !important;
-        opacity: 1 !important;
-        transform: none !important;
     }
 }

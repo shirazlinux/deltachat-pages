@@ -1,9 +1,16 @@
 function main() {
+    var boxes = document.getElementById("boxes");
+    var summary = document.getElementById("boxes-summary");
+    var rec = document.getElementById("recommendation");
+    if (!boxes || !summary || !rec) {
+        return;
+    }
     var os = userAgentToOS();
-    if (os!=='') {
-        document.getElementById("boxes").removeAttribute("open");
-        document.getElementById("boxes-summary").hidden = false;
-        document.getElementById("recommendation").appendChild(document.getElementById(os));
+    var chosen = os ? document.getElementById(os) : null;
+    if (chosen) {
+        rec.appendChild(chosen);
+        summary.hidden = false;
+        boxes.removeAttribute("open");
     }
 }
 

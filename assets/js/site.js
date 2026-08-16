@@ -99,6 +99,12 @@
     });
   }
 
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.getRegistrations().then(function (regs) {
+      regs.forEach(function (reg) { reg.unregister(); });
+    });
+  }
+
   document.documentElement.classList.add("js");
   var file = (location.pathname.split("/").pop() || "index.html");
   if (!file || file === "/" || file === "index.html") {
