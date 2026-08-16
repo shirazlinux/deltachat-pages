@@ -99,32 +99,6 @@
     });
   }
 
-  function revealOnScroll() {
-    var nodes = document.querySelectorAll("main .post-box, .download-content .box");
-    if (!nodes.length) return;
-    function show(n) { n.classList.add("is-visible"); }
-    if (!("IntersectionObserver" in window)) {
-      nodes.forEach(show);
-      return;
-    }
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          show(entry.target);
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.04, rootMargin: "40px 0px" });
-    nodes.forEach(function (n, i) {
-      n.classList.add("reveal");
-      n.style.setProperty("--delay", (Math.min(i, 8) * 50) + "ms");
-      io.observe(n);
-    });
-    setTimeout(function () {
-      nodes.forEach(show);
-    }, 500);
-  }
-
   document.documentElement.classList.add("js");
   var file = (location.pathname.split("/").pop() || "index.html");
   if (!file || file === "/" || file === "index.html") {
@@ -133,11 +107,6 @@
   markCurrentNav();
   convertTimes();
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", function () {
-      convertTimes();
-      revealOnScroll();
-    });
-  } else {
-    revealOnScroll();
+    document.addEventListener("DOMContentLoaded", convertTimes);
   }
 })();
