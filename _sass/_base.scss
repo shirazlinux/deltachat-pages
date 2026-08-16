@@ -171,14 +171,11 @@ html[dir="rtl"] {
     }
 
     /*
-     * Nav alignment for Persian only:
-     * - html[dir=rtl] reverses flex row and mis-orders logo vs items
-     * - inline logo bottom:-3px is tuned for Latin metrics and skews Persian text
-     * Keep header chrome in LTR order (logo left, items after) like other languages;
-     * page content below stays RTL.
+     * Centered RTL nav: drop the LTR lock so items read right-to-left
+     * (forum … home … logo) and stay as one centered group.
      */
     nav {
-        direction: ltr;
+        direction: rtl;
         text-align: center;
     }
 
@@ -189,8 +186,9 @@ html[dir="rtl"] {
         justify-content: center;
         flex-wrap: wrap;
         gap: 0.55em 0.85em;
-        margin: 0;
+        margin: 0 auto;
         padding: 0;
+        width: 100%;
         list-style: none;
     }
 
