@@ -9,9 +9,9 @@ function main() {
     var chosen = os ? document.getElementById(os) : null;
     if (chosen) {
         rec.appendChild(chosen);
-        summary.hidden = false;
-        boxes.removeAttribute("open");
     }
+    summary.hidden = false;
+    boxes.setAttribute("open", "");
 }
 
 function userAgentToOS() {

@@ -4,9 +4,6 @@ lang: fa
 downloads: true
 ---
 
-نسخه‌های دسکتاپ نیازی به نصب دلتاچت روی گوشی ندارند.
-
-
 ## فهرست تغییرات و موارد بیشتر {#changelogs}
 
 - فهرست تغییرات: [دسکتاپ](https://github.com/deltachat/deltachat-desktop/blob/master/CHANGELOG.md)،
