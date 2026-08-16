@@ -414,15 +414,9 @@ html[dir="rtl"] footer a {
     transition: color 0.2s ease, transform 0.2s ease;
 }
 
-html.js[dir="rtl"] .reveal:not(.is-visible) {
-    opacity: 0;
-    transform: translateY(16px);
-}
-
 html[dir="rtl"] .reveal.is-visible {
-    opacity: 1;
-    transform: none;
-    transition: opacity 0.55s ease var(--delay, 0ms), transform 0.55s ease var(--delay, 0ms);
+    animation: rise-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: var(--delay, 0ms);
 }
 
 @media (prefers-reduced-motion: reduce) {
