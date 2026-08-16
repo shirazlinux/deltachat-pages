@@ -818,6 +818,35 @@ html[dir="rtl"] .toc {
 .cta-band { text-align: center; }
 .cta-band p { max-width: 36rem; margin-inline: auto; }
 
+.contribute-page .page-hero {
+    text-align: center;
+    padding: 0.4rem 0.4rem 1.4rem;
+}
+
+.contribute-page .page-hero h1 {
+    margin: 0 auto 0.75rem;
+    font-size: clamp(1.7rem, 3.4vw, 2.2rem);
+}
+
+.contribute-page .band,
+.contribute-page .iran-panel {
+    margin-inline: 0;
+}
+
+.contribute-page .cards-tight {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.contribute-page .card p:last-child {
+    margin-bottom: 0;
+}
+
+.contribute-note {
+    text-align: center;
+    color: #4a585f;
+    margin: 1rem 0 0;
+}
+
 @media (prefers-reduced-motion: reduce) {
     html[dir="rtl"] * {
         animation: none !important;
