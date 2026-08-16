@@ -57,26 +57,26 @@ exclude:
   - tools
   - venv
   - _posts
-  - ca
-  - cs
-  - de
-  - en
-  - es
-  - eu
-  - fr
-  - gl
-  - id
-  - it
-  - nl
-  - pl
-  - pt
-  - pt_BR
-  - ru
-  - sk
-  - sq
-  - tr
-  - uk
-  - zh_CN
+  - ca/
+  - cs/
+  - de/
+  - en/
+  - es/
+  - eu/
+  - fr/
+  - gl/
+  - id/
+  - it/
+  - nl/
+  - pl/
+  - pt/
+  - pt_BR/
+  - ru/
+  - sk/
+  - sq/
+  - tr/
+  - uk/
+  - zh_CN/
   - 35c3.html
   - 36c3.html
   - 37c3.html
