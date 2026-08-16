@@ -46,5 +46,37 @@ plugins:
 # include .well-known for flathub verification
 include: [".well-known"]
 
-# the tools directory contains cached files downloaded from transifex, ignore it
-exclude: ["tools", "venv"]
+# Persian-only site for deltachat.ir — skip other language trees and English posts
+exclude:
+  - tools
+  - venv
+  - _posts
+  - ca
+  - cs
+  - de
+  - en
+  - es
+  - eu
+  - fr
+  - gl
+  - id
+  - it
+  - nl
+  - pl
+  - pt
+  - pt_BR
+  - ru
+  - sk
+  - sq
+  - tr
+  - uk
+  - zh_CN
+  - 35c3.html
+  - 36c3.html
+  - 37c3.html
+  - 38c3.html
+  - 39c3.html
+  - fosdem26.html
+
+url: https://deltachat.ir
+lang: fa
