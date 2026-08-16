@@ -116,6 +116,8 @@ html[dir="rtl"] header nav ul {
     align-items: center;
     justify-content: flex-start;
     flex-wrap: wrap;
+    flex: 0 0 auto;
+    width: max-content;
     gap: 0.2rem;
     margin: 0;
     padding: 0.15rem;
@@ -284,6 +286,8 @@ html[dir="rtl"] .footer-nav {
     justify-content: center;
     align-items: center;
     gap: 0.35rem;
+    width: max-content;
+    max-width: 100%;
     padding: 0.15rem;
     background: rgba(54, 78, 89, 0.05);
     border-radius: 999px;
