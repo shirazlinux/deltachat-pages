@@ -78,20 +78,43 @@ html[dir="rtl"] nav ul {
     gap: 0.35rem 0.55rem;
 }
 
-html[dir="rtl"] nav li a {
+html[dir="rtl"] nav li a,
+html[dir="rtl"] nav li a:link,
+html[dir="rtl"] nav li a:visited,
+html[dir="rtl"] nav li a:active,
+html[dir="rtl"] nav li a:focus {
     color: #fff;
     font-weight: 500;
     font-size: 0.98rem;
     padding: 0.4em 0.75em;
     border-radius: 999px;
+    background: transparent;
+    text-decoration: none;
     transition: background 0.15s ease, color 0.15s ease;
 }
 
-html[dir="rtl"] nav li a:hover,
+/* Click must not leave :focus painted; only real hover / keyboard. */
 html[dir="rtl"] nav li a:focus {
+    background: transparent;
+    outline: none;
+}
+
+html[dir="rtl"] nav li a:focus-visible {
     background: rgba(255, 255, 255, 0.14);
-    text-decoration: none;
-    color: #fff;
+    outline: 2px solid var(--ir-saffron);
+    outline-offset: 2px;
+}
+
+@media (hover: hover) {
+    html[dir="rtl"] nav li a:hover {
+        background: rgba(255, 255, 255, 0.14);
+        color: #fff;
+        text-decoration: none;
+    }
+}
+
+html[dir="rtl"] nav li a[aria-current="page"] {
+    background: rgba(255, 255, 255, 0.18);
 }
 
 html[dir="rtl"] nav li[aria-hidden="true"] a {
