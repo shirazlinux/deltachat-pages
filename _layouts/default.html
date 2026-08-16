@@ -27,7 +27,7 @@
 <link rel="apple-touch-icon" href="/assets/logos/apple-touch-icon.png" />
 </head>
 
-<body id="top">
+<body id="top"{% if page.permalink == '/' or page.name == 'index.md' %} class="home"{% endif %}>
 
 <header>
 <nav dir="rtl">
@@ -76,17 +76,21 @@
 
 </main>
 
-<footer>
-<p>
-    <a href="references.html">{%if tx.references != ""%}{{ tx.references }}{%else%}{{ txEn.references }}{%endif%}</a>
-    | <a href="donate.html">{%if tx.donate != ""%}{{ tx.donate }}{%else%}{{ txEn.donate }}{%endif%}</a>
-    | <a href="imprint.html">{%if tx.imprint != ""%}{{ tx.imprint }}{%else%}{{ txEn.imprint }}{%endif%}</a>
-    | <a href="gdpr-website.html">{%if tx.privacy != ""%}{{ tx.privacy }}{%else%}{{ txEn.privacy }}{%endif%}</a>
-</p>
+<footer class="site-footer" dir="rtl">
+<div class="footer-inner">
+<nav class="footer-nav">
+<a href="references.html">{%if tx.references != ""%}{{ tx.references }}{%else%}{{ txEn.references }}{%endif%}</a>
+<a href="donate.html">{%if tx.donate != ""%}{{ tx.donate }}{%else%}{{ txEn.donate }}{%endif%}</a>
+<a href="imprint.html">{%if tx.imprint != ""%}{{ tx.imprint }}{%else%}{{ txEn.imprint }}{%endif%}</a>
+<a href="gdpr-website.html">{%if tx.privacy != ""%}{{ tx.privacy }}{%else%}{{ txEn.privacy }}{%endif%}</a>
+</nav>
 {% include subscribe-to-feed-links.html %}
-<p>
-© ۱۴۰۵ مشارکت‌کنندگان دلتاچت
+<p class="footer-copy">
+<span>مشارکت‌کنندگان دلتاچت</span>
+<span class="footer-dot">·</span>
+<span>۱۴۰۵</span>
 </p>
+</div>
 </footer>
 
 <script src="/assets/js/site.js"></script>

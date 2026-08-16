@@ -123,6 +123,10 @@
   }
 
   document.documentElement.classList.add("js");
+  var file = (location.pathname.split("/").pop() || "index.html");
+  if (!file || file === "/" || file === "index.html") {
+    document.body.classList.add("home");
+  }
   markCurrentNav();
   convertTimes();
   if (document.readyState === "loading") {
