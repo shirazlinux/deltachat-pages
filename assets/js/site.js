@@ -109,7 +109,10 @@
     document.documentElement.setAttribute("data-theme", theme);
     try { localStorage.setItem("dc-theme", theme); } catch (e) {}
     var btn = document.querySelector(".theme-toggle");
-    if (btn) btn.textContent = theme === "dark" ? "روز" : "شب";
+    if (btn) {
+      btn.setAttribute("aria-label", theme === "dark" ? "رفتن به حالت روشن" : "رفتن به حالت تاریک");
+      btn.setAttribute("title", theme === "dark" ? "حالت روشن" : "حالت تاریک");
+    }
   }
   var saved;
   try { saved = localStorage.getItem("dc-theme"); } catch (e) { saved = null; }
