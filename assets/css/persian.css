@@ -639,6 +639,34 @@ body.help .help-top {
     font-weight: 600;
 }
 
+body.help .help-section > p,
+body.help .help-section > ul {
+    background: #fff;
+    border: 1px solid rgba(54, 78, 89, 0.1);
+    border-radius: 16px;
+    padding: 0.95rem 1.15rem;
+    margin: 0 0 0.85rem;
+}
+
+body.help .help-section > ul {
+    list-style: none;
+}
+
+body.help .help-section > ul > li {
+    margin: 0;
+    padding: 0.55rem 0;
+    border-top: 1px solid rgba(54, 78, 89, 0.07);
+}
+
+body.help .help-section > ul > li:first-child {
+    border-top: 0;
+    padding-top: 0;
+}
+
+body.help .help-section > ul > li > p {
+    margin: 0.15rem 0;
+}
+
 body.help .help-qa {
     background: #fff;
     border: 1px solid rgba(54, 78, 89, 0.1);
