@@ -115,7 +115,72 @@
   }
   markCurrentNav();
   convertTimes();
+  function ready() {
+    convertTimes();
+    enhanceHelp();
+  }
   if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", convertTimes);
+    document.addEventListener("DOMContentLoaded", ready);
+  } else {
+    enhanceHelp();
   }
 })();
+
+function enhanceHelp() {
+  var main = document.querySelector("body.help main");
+  if (!main || main.getAttribute("data-help-ready") === "1") return;
+  main.setAttribute("data-help-ready", "1");
+
+  var children = Array.prototype.slice.call(main.children);
+  var start = 0;
+  var i;
+  for (i = 0; i < children.length; i++) {
+    if (children[i].matches("ul") && children[i].querySelector("ul")) {
+      children[i].classList.add("help-toc");
+      start = i + 1;
+      break;
+    }
+  }
+
+  var rest = children.slice(start);
+  if (!rest.length) return;
+
+  var frag = document.createDocumentFragment();
+  var section = null;
+  var qa = null;
+
+  rest.forEach(function (el) {
+    if (el.tagName === "H2") {
+      qa = null;
+      section = document.createElement("section");
+      section.className = "help-section";
+      section.appendChild(el);
+      var top = document.createElement("a");
+      top.className = "help-top";
+      top.href = "#top";
+      top.textContent = "بازگشت به فهرست";
+      section.appendChild(top);
+      frag.appendChild(section);
+      return;
+    }
+    if (el.tagName === "H3") {
+      if (!section) {
+        section = document.createElement("section");
+        section.className = "help-section";
+        frag.appendChild(section);
+      }
+      qa = document.createElement("article");
+      qa.className = "help-qa";
+      qa.appendChild(el);
+      section.appendChild(qa);
+      return;
+    }
+    if (qa) {
+      qa.appendChild(el);
+    } else if (section) {
+      section.appendChild(el);
+    }
+  });
+
+  main.appendChild(frag);
+}
