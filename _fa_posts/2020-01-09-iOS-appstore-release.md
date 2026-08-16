@@ -1,12 +1,12 @@
 ---
 title: "Delta Chat برای iPhone و iPad منتشر شد - همین حالا از App Store آی‌اواس بگیرید!"
 author: compl4xx
-image: ../assets/blog/screenshots/2020-01-09-delta-chat-iOS-appstore-chat-list.jpg
+image: /assets/blog/screenshots/2020-01-09-delta-chat-iOS-appstore-chat-list.jpg
 com_id: 103459387798382023
 date: 2020-01-09
 ---
 
-<img src="../assets/blog/screenshots/2020-01-09-delta-chat-iOS-weekend-group-chat.png" width="270" style="float: right; margin: 10px;display: block;" /> 
+<img src="/assets/blog/screenshots/2020-01-09-delta-chat-iOS-weekend-group-chat.png" width="270" style="float: right; margin: 10px;display: block;" /> 
 **تا دیروز فقط می‌توانستید از Delta Chat روی Android، Windows، MacOS
 و Linux استفاده کنید. حالا می‌توانید تجربه Delta را روی همه پلتفرم‌های اصلی داشته باشید!**
 
@@ -37,10 +37,10 @@ date: 2020-01-09
 نه! اپ iOS را از اینجا می‌توانید بگیرید:
 
 <a href="https://apps.apple.com/app/delta-chat/id1459523234"
-target="_blank"><img src="../assets/badges/get-it-on-ios.png" width="200"
+target="_blank"><img src="/assets/badges/get-it-on-ios.png" width="200"
 style="margin: 10px;" /></a>
 
-<img src="../assets/blog/screenshots/2020-01-09-delta-chat-iOS-appstore-chat-list.jpg" width="250" style="float: right; margin: 10px;display: block;" /> 
+<img src="/assets/blog/screenshots/2020-01-09-delta-chat-iOS-appstore-chat-list.jpg" width="250" style="float: right; margin: 10px;display: block;" /> 
 
 ## بعد چه می‌شود؟
 
@@ -64,4 +64,4 @@ style="margin: 10px;" /></a>
 iOS جدید](https://github.com/deltachat/deltachat-ios/issues) ثبت کنید یا به [انجمن
 پشتیبانی](https://support.delta.chat) سر بزنید.
 
-<img src="../assets/blog/screenshots/2020-01-09-delta-chat-iOS-appstore-contacts-new-chat.jpg" width="250" style=" margin: 10px;display: block;" /> 
+<img src="/assets/blog/screenshots/2020-01-09-delta-chat-iOS-appstore-contacts-new-chat.jpg" width="250" style=" margin: 10px;display: block;" /> 

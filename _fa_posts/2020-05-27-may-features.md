@@ -1,7 +1,7 @@
 ---
 title: قابلیت‌های Delta برای ماه مه - کلیدهای ECC، حذف خودکار پیام‌ها، اسکن کد QR با دسکتاپ
 author: compl4xx
-image: ../assets/blog/screenshots/2020-05-06-delta-chat-desktop-scan-qr-code.jpg
+image: /assets/blog/screenshots/2020-05-06-delta-chat-desktop-scan-qr-code.jpg
 com_id: 104241423904856714
 date: 2020-05-27
 ---
@@ -17,7 +17,7 @@ date: 2020-05-27
 - تغییر نام مخاطبینتان تا از هم تشخیص‌شان دهید
 - برای حساب‌های جدید، کلیدهای ed25519 تولید می‌شوند. کلیدهای جدید کوچک‌تر و سریع‌ترند. [این ترافیک](https://delta.chat/en/2020-03-11-reduced-message-size) و زمان صرفه‌جویی می‌کند.
 
-![تصویری از کلاینت دسکتاپ Delta Chat در حال اسکن کد QR.](../assets/blog/screenshots/2020-05-06-delta-chat-desktop-scan-qr-code.jpg)
+![تصویری از کلاینت دسکتاپ Delta Chat در حال اسکن کد QR.](/assets/blog/screenshots/2020-05-06-delta-chat-desktop-scan-qr-code.jpg)
 
 *حالا می‌توانید با کلاینت دسکتاپ کدهای QR را اسکن کنید.*
 
@@ -29,7 +29,7 @@ date: 2020-05-27
 - جستجو در راهنمای درون‌اپ
 - برای حساب‌های جدید، کلیدهای Ed25519 تولید می‌شوند. کلیدهای جدید کوچک‌تر و سریع‌ترند. [این ترافیک](https://delta.chat/en/2020-03-11-reduced-message-size) و زمان صرفه‌جویی می‌کند.
 
-![جستجو در چت‌ها در اپ اندروید](../assets/blog/screenshots/2020-05-06-delta-chat-android-chat-search.png)
+![جستجو در چت‌ها در اپ اندروید](/assets/blog/screenshots/2020-05-06-delta-chat-android-chat-search.png)
 
 *در همه پیام‌های یک چت جستجو کنید و بین پیام‌های یافت‌شده جابه‌جا شوید.*
 
@@ -41,7 +41,7 @@ date: 2020-05-27
 - تابع پایه Share-to-Delta
 - برای حساب‌های جدید، کلیدهای Ed25519 تولید می‌شوند. کلیدهای جدید کوچک‌تر و سریع‌ترند. [این ترافیک](https://delta.chat/en/2020-03-11-reduced-message-size) و زمان صرفه‌جویی می‌کند.
 
-![حذف خودکار پیام‌ها روی iOS و Android.](../assets/blog/screenshots/2020-05-06-delta-chat-ios-autodelete.jpg)
+![حذف خودکار پیام‌ها روی iOS و Android.](/assets/blog/screenshots/2020-05-06-delta-chat-ios-autodelete.jpg)
 
 *می‌توانید پیام‌هایتان را به‌طور خودکار حذف کنید تا روی دستگاه فضا صرفه‌جویی شود یا در برابر سرقت محافظت شود.*
 

@@ -1,7 +1,7 @@
 ---
 title: راهنمای جدید راه‌اندازی سرورهای ایمیل برای Delta Chat — و کارگاه‌های پیش رو!
 author: missytake, brabo
-image: ../assets/blog/mailcow-UI-login.png
+image: /assets/blog/mailcow-UI-login.png
 com_id: 109761861452626888
 date: 2023-01-27
 ---

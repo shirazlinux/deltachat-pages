@@ -1,7 +1,7 @@
 ---
 title: درخواست روسیه برای داده کاربران Delta Chat ... رد شد.
 author: holger
-image: ../assets/blog/2020-roskomnadzor.png
+image: /assets/blog/2020-roskomnadzor.png
 com_id: 104092240016564812
 date: 2020-05-01
 ---
@@ -12,8 +12,8 @@ Delta Chat یک پیام‌رسان غیرمتمرکز است و سرورهای 
 
 درود فراوان به اکوسیستم ایمیل که جداسازی استانداردشده‌ای بین اپ‌ها (MUA) و انتقال پیام (MTA) دارد، و آن هم در مقیاسی سیاره‌ای و با بهره‌برداری متنوع ... حتی اگر کمی شلوغ و کندحرکت باشد ;)
 
-<a href="../assets/blog/2020-roskomnadzor.pdf">
-    <img src="../assets/blog/2020-roskomnadzor.png"
+<a href="/assets/blog/2020-roskomnadzor.pdf">
+    <img src="/assets/blog/2020-roskomnadzor.png"
          width="260" style="border-width: 1px; border-color: grey; border-style: solid;"/><br>
     <b>پاسخ رسمی به درخواست دولت روسیه برای داده کاربران Delta Chat</b>
 </a>

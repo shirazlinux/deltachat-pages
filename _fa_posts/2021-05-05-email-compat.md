@@ -1,7 +1,7 @@
 ---
 title: انتشارهای سازگاری با ایمیل
 author: bjoern
-image: ../assets/blog/2021-05-html-mail.jpg
+image: /assets/blog/2021-05-html-mail.jpg
 com_id: 106220876204231707
 date: 2021-05-05
 ---
@@ -17,7 +17,7 @@ _بلیط قطار گرفته‌اید؟_
 _اعلانی از سرویس بسته پستی؟_
 _دعوت‌نامه؟_
 
-<img src="../assets/blog/2021-05-html-mail.jpg" width="250" style="float: right; clear:both; margin-left:.1em; margin-bottom:.2em;" alt="Screenshot with &quot;Show classic e-mails&quot; option" />
+<img src="/assets/blog/2021-05-html-mail.jpg" width="250" style="float: right; clear:both; margin-left:.1em; margin-bottom:.2em;" alt="Screenshot with &quot;Show classic e-mails&quot; option" />
 
 همه این پیام‌ها ممکن است به‌صورت **ایمیل‌های HTML با قالب‌بندی غنی** بیایند
 که اکنون به‌خوبی مستقیماً داخل Delta Chat 1.20 نمایش داده می‌شوند.

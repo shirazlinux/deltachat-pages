@@ -1,7 +1,7 @@
 ---
 title: "جلسات در #34C3 و اخبار دیگر"
 author: Björn Petersen
-image: ../assets/blog/20171215-asm-delta-enigmail.jpg
+image: /assets/blog/20171215-asm-delta-enigmail.jpg
 date: 2017-12-21
 ---
 
@@ -30,7 +30,7 @@ date: 2017-12-21
 در آینده نزدیک انتظار داریم این با کلاینت‌های دیگر هم کار کند و Delta Chat هم آماده _دریافت_ کلیدها خواهد بود.
 
 
-![پیام راه‌اندازی Autocrypt بین Delta Chat و Thunderbird](../assets/blog/20171215-asm-delta-enigmail.jpg)
+![پیام راه‌اندازی Autocrypt بین Delta Chat و Thunderbird](/assets/blog/20171215-asm-delta-enigmail.jpg)
 
 
 ## نسخه نهایی Autocrypt Level 1

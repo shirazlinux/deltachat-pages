@@ -1,7 +1,7 @@
 ---
 title: Delta Chat در HACKarnaval پاریس
 author: Björn Petersen
-image: ../assets/blog/20180516-hackarnaval.png
+image: /assets/blog/20180516-hackarnaval.png
 date: 2018-05-16
 ---
 
@@ -10,7 +10,7 @@ HACKarnaval پاریس خواهند داشت: ["Delta.chat, introduction pratiqu
 
 موضوعات برنامه‌ریزی‌شده شامل معرفی سریع نحوه کار Delta.chat و چگونگی رعایت مقررات عمومی حفاظت از داده اتحادیه اروپا (GDPR) و سپس یک جلسه عملی است.
 
-![لوگوی HACKarnaval](../assets/blog/20180516-hackarnaval.png)
+![لوگوی HACKarnaval](/assets/blog/20180516-hackarnaval.png)
 
 جلسه پنج‌شنبه ۱۷ مه ساعت ۱۱ صبح در Musée des arts et métiers، ۶۰ rue Réaumur، پاریس شروع می‌شود. ورود رایگان است.
 

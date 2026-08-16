@@ -1,7 +1,7 @@
 ---
 title: چه چیزی یک ارائه‌دهنده ایمیل خوب می‌سازد؟ بیایید بفهمیم :)
 author: missytake, jette, holga
-image: ../assets/blog/eppd-criteria-final.jpg
+image: /assets/blog/eppd-criteria-final.jpg
 com_id: 106914478580054923
 date: 2021-09-11
 ---
@@ -10,8 +10,8 @@ date: 2021-09-11
 
 اوایل امسال برای تأمین مالی [NGI](https://www.ngi.eu/) اتحادیه اروپا درخواست دادیم تا رویکردی جامع برای مقایسه ارائه‌دهنده‌های ایمیل بسازیم و همزمان اپ‌هایمان را هم بهبود دهیم. موفق شدیم از [کنسرسیوم DAPSI EU](https://dapsi.ngi.eu/hall-of-fame/eppd/) بودجه بگیریم تا رویکرد جامع‌تری برای مقایسه ارائه‌دهنده‌های ایمیل پشتیبانی شود. برای یافتن معیارهای مقایسه مفید، به‌صورت نظام‌مند از کاربران حرفه‌ای Delta Chat از ده کشور پرسیدیم از یک ارائه‌دهنده چه می‌خواهند — از جمله این‌که جوامعشان درباره ارائه‌دهنده‌های مختلف چه چیزهایی را دوست دارند یا ندارند. تازه گزارش را تمام کردیم و مجموعه کاری از معیارها داریم که از آن راضی هستیم.
 
-<a href="../assets/blog/eppd_criteria_final.pdf">
-    <img src="../assets/blog/eppd-criteria-final.jpg"
+<a href="/assets/blog/eppd_criteria_final.pdf">
+    <img src="/assets/blog/eppd-criteria-final.jpg"
          width="260" style="border-width: 1px; border-color: grey; border-style: solid;"/><br>
     <b>Download</b> eppd_criteria_final.pdf
 </a>

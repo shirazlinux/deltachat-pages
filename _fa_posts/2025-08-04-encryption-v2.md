@@ -2,11 +2,11 @@
 title: "Delta Chat V2: ارتقای امنیتی عمده، پروفایل‌های مخاطب زیباتر، اقدام ایمیل جدید و دسترسی مستقیم به اپ در چت‌ها"
 author: olgax, r10s, l, hocuri, adb, ndh, amzd, xenia, nami, wofwca, iequidoo, treefit, sebi, lothar, gerry, dignifiedquire, hko, alireza, feld, flub, rako, dkg, ...
 date: 2025-08-04
-image: ../assets/blog/2vampire.png
+image: /assets/blog/2vampire.png
 com_id: 114970861526411745
 ---
 
-<img src="../assets/blog/2vampire.png" style="width:240px; float:right; clear:both; margin-bottom:.2em;" />
+<img src="/assets/blog/2vampire.png" style="width:240px; float:right; clear:both; margin-bottom:.2em;" />
 **با Delta Chat نسخه ۲، چت‌ها همیشه و به‌طور پیش‌فرض رمزنگاری سرتاسری دارند.**
 قبلاً ممکن بود چت‌های بدون تیک سبز حاوی پیام‌هایی بدون رمزنگاری سرتاسری باشند.
 دیگر نه.
@@ -17,7 +17,7 @@ com_id: 114970861526411745
 آن‌ها *فقط* پیام‌رسان قابل‌اعتماد و لذت‌بخشی می‌خواهند که چت‌ها، پیام‌ها و مخاطبینشان را خصوصی نگه دارد.
 گفتمان دهه‌ای درباره چگونگی رسیدن به این «فقط» ادامه دارد و انتشارهای V2 سهم ما در آن است.
 
-<img src="../assets/blog/2025-07-no-desktop-padlock.png" style="width:100%; margin-bottom:.2em;" />
+<img src="/assets/blog/2025-07-no-desktop-padlock.png" style="width:100%; margin-bottom:.2em;" />
 
 ## انتشار ارتقاهای امنیتی عمده در اکوسیستم‌های فدرال
 
@@ -37,7 +37,7 @@ com_id: 114970861526411745
 تا حد زیادی نامرتبط به نحوه ارتقای سرورها است.
 
 <a href="http://github.com/chatmail/core/blob/main/README.md">
-<img src="../assets/logos/core-rust-logo.png" style="width:100px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" />
+<img src="/assets/logos/core-rust-logo.png" style="width:100px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" />
 </a>
 **دوم،** Delta Chat و همه کلاینت‌های chatmail دیگر
 کتابخانه [هسته Rust chatmail](https://github.com/chatmail/core/blob/main/README.md) را تعبیه می‌کنند.
@@ -66,7 +66,7 @@ com_id: 114970861526411745
 ## رله‌های Chatmail: لایه دوم اجبار E2E
 
 <a href="https://chatmail.at">
-<img src="../assets/logos/chatmail.png" style="width:100px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" />
+<img src="/assets/logos/chatmail.png" style="width:100px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" />
 </a>
 
 [رله‌های Chatmail](https://chatmail.at/relays) برای onboarding پیش‌فرض کاربران Delta Chat استفاده می‌شوند و
@@ -84,7 +84,7 @@ com_id: 114970861526411745
 
 ## استفاده از ایمیل کلاسیک بهبود یافت اما نیاز به opt-in دارد
 
-<img src="../assets/blog/email-icon.png" style="width:100px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" />
+<img src="/assets/blog/email-icon.png" style="width:100px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" />
 نمی‌توانید پیام بدون رمزنگاری سرتاسری دریافت یا ارسال کنید
 وقتی با [رله‌های chatmail](https://chatmail.at/relays) onboard می‌شوید،
 اما می‌توانید دستی حساب ایمیل کلاسیک راه‌اندازی کنید، همچنین به‌عنوان پروفایل اضافی.
@@ -96,8 +96,8 @@ com_id: 114970861526411745
 عموماً آسان‌تر شناخته می‌شوند چون آواتارهای چت هم از همان آیکون نامه کسل‌کننده استفاده می‌کنند
 و پیام‌های چت در چت‌های نامه هرگز رمزنگاری سرتاسری نمی‌شوند.
 
-<img src="../assets/blog/2025-07-email-subject.png" style="width:300px; margin-right:.5em; margin-bottom:.2em;" />
-<img src="../assets/blog/2025-07-emails.png" style="width:300px; margin-right:.5em; margin-bottom:.2em;" />
+<img src="/assets/blog/2025-07-email-subject.png" style="width:300px; margin-right:.5em; margin-bottom:.2em;" />
+<img src="/assets/blog/2025-07-emails.png" style="width:300px; margin-right:.5em; margin-bottom:.2em;" />
 
 
 ## پروفایل‌های مخاطب روی همه پلتفرم‌ها زیباترند
@@ -108,8 +108,8 @@ com_id: 114970861526411745
 پروفایل مخاطب جدید هدف دارد به کاربران کمک کند
 اعضای گروه و طرف‌های چت را آسان‌تر شناسایی کنند.
 
-<img src="../assets/blog/2025-07-profile-android.png" style="width:300px; margin-right:.5em; margin-bottom:.2em;" />
-<img src="../assets/blog/2025-07-profile-ios.png" style="width:300px; margin-right:.5em; margin-bottom:.2em;" />
+<img src="/assets/blog/2025-07-profile-android.png" style="width:300px; margin-right:.5em; margin-bottom:.2em;" />
+<img src="/assets/blog/2025-07-profile-ios.png" style="width:300px; margin-right:.5em; margin-bottom:.2em;" />
 
 ## میانبر به اپ‌های اخیراً استفاده‌شده در چت‌ها
 
@@ -119,7 +119,7 @@ com_id: 114970861526411745
 و درباره معرفی [شبکه‌سازی Peer-to-Peer بلادرنگ](https://delta.chat/en/2024-11-20-webxdc-realtime)،
 و سپس [اجرای بازی چندنفره Quake هماهنگ‌شده بین همتاهای chatmail](https://chaos.social/@delta/114517181096683376).
 
-<img src="../assets/blog/2025-07-app-quick-start.png" style="width:500px; margin-right:.5em; margin-bottom:.2em;" />
+<img src="/assets/blog/2025-07-app-quick-start.png" style="width:500px; margin-right:.5em; margin-bottom:.2em;" />
 
 
 ## پس‌نوشت: اکوسیستم chatmail در حرکت است
@@ -184,4 +184,4 @@ com_id: 114970861526411745
 مدتی پیش، والد یک مشارکت‌کننده و کاربر بلندمدت Delta Chat
 برگشت و گفت: «همه‌چیز خوب است! اما چرا هر پیام یک کیف دستی دارد؟»
 
-<img src="../assets/blog/handbag.png" style="width:100px; display: block; margin: auto;" />
+<img src="/assets/blog/handbag.png" style="width:100px; display: block; margin: auto;" />

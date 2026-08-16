@@ -2,7 +2,7 @@
 title: "Delta Chat Desktop، اما در حال اجرا داخل Firefox 🦊"
 author: treefit, nojisan
 date: 2025-05-22
-image: ../assets/blog/2025-05-22-browser-edition/browser-thumbnail.png
+image: /assets/blog/2025-05-22-browser-edition/browser-thumbnail.png
 com_id: 114551763057700815
 excerpt: به‌عنوان بخشی از پروژه پورت Delta Chat Desktop از Electron به Tauri، راه‌اندازی‌ای را نمایش می‌دهیم که اپ دسکتاپ ما در Firefox اجرا می‌شود و دیگر به Electron یا Chromium وابسته نیست. این ویدیو و پست آنچه از قبل کار می‌کند و آنچه کار نمی‌کند را مرور می‌کند و عموماً برای توسعه‌دهندگان و کاربران متخصص هدف‌گذاری شده.
 ---
@@ -10,7 +10,7 @@ excerpt: به‌عنوان بخشی از پروژه پورت Delta Chat Desktop 
 به‌عنوان بخشی از پروژه پورت Delta Chat Desktop از Electron به Tauri[^3]، راه‌اندازی‌ای را نمایش می‌دهیم که اپ دسکتاپ ما در Firefox اجرا می‌شود و دیگر به Electron یا Chromium وابسته نیست. این ویدیو و پست آنچه از قبل کار می‌کند و آنچه کار نمی‌کند را مرور می‌کند و عموماً برای توسعه‌دهندگان و کاربران متخصص هدف‌گذاری شده.
 
 <figure>
-    <img src="../assets/blog/2025-05-22-browser-edition/browser-screenshot-firefox.png" alt="Delta Chat Desktop UI running in the Firefox Browser" style="max-width: 100%; aspect-ratio: 2934 / 1782;" />
+    <img src="/assets/blog/2025-05-22-browser-edition/browser-screenshot-firefox.png" alt="Delta Chat Desktop UI running in the Firefox Browser" style="max-width: 100%; aspect-ratio: 2934 / 1782;" />
     <figcaption>
         Delta Chat، در حال اجرا در مرورگر Firefox
     </figcaption>
@@ -52,7 +52,7 @@ excerpt: به‌عنوان بخشی از پروژه پورت Delta Chat Desktop 
 	- treefit از قبل [افزونه‌ای برای اجرا روی home assistant](https://codeberg.org/treefit/deltachat-homeassistant-addon) ساخته
 
 <figure>
-    <img alt="Delta Chat Web inside of Home Assistant" src="../assets/blog/2025-05-22-browser-edition/browser-edition-in-home-assistant.png" style="max-width: 100%" />
+    <img alt="Delta Chat Web inside of Home Assistant" src="/assets/blog/2025-05-22-browser-edition/browser-edition-in-home-assistant.png" style="max-width: 100%" />
     <figcaption>Delta Chat Web داخل Home Assistant</figcaption>
 </figure>
 
@@ -69,7 +69,7 @@ excerpt: به‌عنوان بخشی از پروژه پورت Delta Chat Desktop 
 
 کد رابط runtime: <https://github.com/deltachat/deltachat-desktop/blob/main/packages/runtime/runtime.ts#L29>
 
-<img src="../assets/blog/2025-05-22-browser-edition/runtime-interface.svg" style="max-width: 100%" alt="Diagram visualizing the before and after"/>
+<img src="/assets/blog/2025-05-22-browser-edition/runtime-interface.svg" style="max-width: 100%" alt="Diagram visualizing the before and after"/>
 
 <details>
     <summary>معایب و نکات نسخه فعلی مرورگر</summary>

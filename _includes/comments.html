@@ -1,6 +1,6 @@
 {% assign mastodon_instance = "chaos.social" %}
 {% assign mastodon_user = "delta" %}
-<link rel="stylesheet" href="../assets/css/comments.css">
+<link rel="stylesheet" href="/assets/css/comments.css">
 <div class="article-content">
 <br>
 <div id="comments-list" style="border-top: 1px solid #BBB;"></div>
@@ -8,7 +8,7 @@
 <p><a id="load-comment" class="comment-button">Show Comments</a></p>
 <p id="comments-hint"><br>You can reply on any Fediverse (Mastodon, Pleroma, etc.) website or app by pasting this URL into the search field of your client:<br>
 <pre><a href='https://{{ mastodon_instance }}/@{{ mastodon_user }}/{{ page.com_id }}' target='_blank'>https://{{ mastodon_instance }}/@{{ mastodon_user }}/{{ page.com_id }}</a></pre>
-<script src="../assets/js/purify.js"></script>
+<script src="/assets/js/purify.js"></script>
 <script>
     document.getElementById('load-comment').addEventListener("click", async () => {
         document.getElementById('load-comment').remove();

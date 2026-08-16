@@ -1,7 +1,7 @@
 ---
 title: صرفه‌جویی در ترافیک شبکه - تلاش‌های Delta برای کاهش اندازه پیام
 author: compl4xx
-image: ../assets/blog/screenshots/2020-03-10-delta-chat-message-size-wifi-charger.jpg
+image: /assets/blog/screenshots/2020-03-10-delta-chat-message-size-wifi-charger.jpg
 com_id: 103804536369030483
 date: 2020-03-11
 ---
@@ -15,7 +15,7 @@ date: 2020-03-11
 این می‌تواند تفاوت حیاتی باشد: آیا اصلاً یک اپ قابل استفاده است، یا
 بیش از حد ترافیک مصرف می‌کند؟
 
-![تابلوی «free Wi-Fi inside» در یک رستوران.](../assets/blog/screenshots/2020-03-10-delta-chat-message-size-wifi-charger.jpg)
+![تابلوی «free Wi-Fi inside» در یک رستوران.](/assets/blog/screenshots/2020-03-10-delta-chat-message-size-wifi-charger.jpg)
 
 *چون خیلی‌ها می‌خواهند در بسته داده‌شان صرفه‌جویی کنند، وای‌فای رایگان یکی از
 اصلی‌ترین پیشنهادهای کافه‌ها و رستوران‌ها شد.*
@@ -41,7 +41,7 @@ date: 2020-03-11
 پیام ارسال می‌شوند.
 
 ![دو پنجره ویرایشگر؛ در سمت چپ یک کلید RSA می‌بینید، در سمت راست یک کلید
-ed25519.](../assets/blog/screenshots/2020-03-10-delta-chat-ed25519-key-size-comparison.png)
+ed25519.](/assets/blog/screenshots/2020-03-10-delta-chat-ed25519-key-size-comparison.png)
 
 *سمت چپ، کلید RSA قدیمی‌ام؛ حتی روی صفحه جا نمی‌شود. سمت راست،
 یک کلید ed25519 جدید.*

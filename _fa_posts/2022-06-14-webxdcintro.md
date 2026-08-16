@@ -1,14 +1,14 @@
 ---
 title: اشتراک‌گذاری اپ‌های وب در یک چت
 author: holga, rosano, r10s
-image: ../assets/logos/webxdc.png
+image: /assets/logos/webxdc.png
 com_id: 108487984933980780
 date: 2022-06-14
 ---
 
 Delta Chat 1.30 پشتیبانی از [اپ‌های webxdc](https://webxdc.org) را معرفی می‌کند: که ممکن می‌کند اپ‌های HTML5 (بسته‌بندی‌شده به‌صورت فایل‌های <code>.xdc</code>) را داخل چت‌هایتان به اشتراک بگذارید، تا هر شرکت‌کننده با کلیک روی "Start" در پیام اپ را اجرا کند. این Delta Chat را به یک اپ پیام‌رسان *قابل‌گسترش* تبدیل می‌کند که در آن اشخاص ثالث می‌توانند به‌راحتی افزونه‌های تعاملی سفارشی چت، به نام «اپ‌های webxdc»، برنامه‌نویسی کنند.
 
-<img src="../assets/logos/webxdc2.png" style="width:160px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" alt="Webxdc Logo" />
+<img src="/assets/logos/webxdc2.png" style="width:160px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" alt="Webxdc Logo" />
 
 
 ## اشتراک‌گذاری اپ‌های webxdc امن و آسان است

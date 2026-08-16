@@ -1,7 +1,7 @@
 ---
 title: کشیدن برای پاسخ و دیگر اخبار اندروید
 author: bjoern
-image: ../assets/blog/2020-11-swipe-to-reply.jpg
+image: /assets/blog/2020-11-swipe-to-reply.jpg
 com_id: 105165541171654876
 date: 2020-11-05
 ---
@@ -14,7 +14,7 @@ date: 2020-11-05
 
 ## کشیدن برای پاسخ (Swipe to Reply)
 
-<img src="../assets/blog/2020-11-swipe-to-reply.jpg" width="330" style="float: left; clear:both; margin-right:1em; margin-bottom:.2em;" alt="User thumb shown swiping a message." />
+<img src="/assets/blog/2020-11-swipe-to-reply.jpg" width="330" style="float: left; clear:both; margin-right:1em; margin-bottom:.2em;" alt="User thumb shown swiping a message." />
 
 یک قابلیت طولانی‌انتظار حالا اینجاست.
 چیز زیادی برای توضیح نیست — این از اپ‌های دیگر خوب شناخته شده:
@@ -35,7 +35,7 @@ date: 2020-11-05
 که از **_واقعاً_ سخت‌ترین کارها** مراقبت می‌کند:
 رمزنگاری، شبکه، پروتکل‌ها، پایگاه داده — ایده را گرفتید.
 
-<img src="../assets/blog/2020-11-machine-room.jpg" width="330" style="float: right; clear:both; margin-left:1em; margin-bottom:.2em;" alt="Some art-like connected electronics on a shaded wall." />
+<img src="/assets/blog/2020-11-machine-room.jpg" width="330" style="float: right; clear:both; margin-left:1em; margin-bottom:.2em;" alt="Some art-like connected electronics on a shaded wall." />
 
 تغییرات در هسته مستقیماً برای کاربر دیده نمی‌شوند.
 منطق این است:
@@ -63,7 +63,7 @@ date: 2020-11-05
 
 ## چند چیز دیگر
 
-<img src="../assets/blog/2020-11-disappearing.jpg" width="330" style="float: right; clear:both; margin-left:1em; margin-bottom:.2em;" alt="Phone screen showing alternatives for how long messages should be retained." />
+<img src="/assets/blog/2020-11-disappearing.jpg" width="330" style="float: right; clear:both; margin-left:1em; margin-bottom:.2em;" alt="Phone screen showing alternatives for how long messages should be retained." />
 
 چند قابلیت دیگر در یک نگاه:
 

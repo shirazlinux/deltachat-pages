@@ -171,8 +171,8 @@ html[dir="rtl"] {
     }
 
     /*
-     * Centered RTL nav: drop the LTR lock so items read right-to-left
-     * (forum … home … logo) and stay as one centered group.
+     * Centered RTL nav: first item in the markup (خانه) sits on the right
+     * and the rest flow left. Logo is last so it lands on the left.
      */
     nav {
         direction: rtl;

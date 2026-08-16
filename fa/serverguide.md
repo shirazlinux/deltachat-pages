@@ -169,7 +169,7 @@ Now you can login to the mailcow web interface at https://mail.example.org. The
 default username is `admin` and the password is `moohoo`. You should change
 this password to something more secure.
 
-![The Mailcow web interface.](../assets/blog/mailcow-UI-login.png)
+![The Mailcow web interface.](/assets/blog/mailcow-UI-login.png)
 
 Next, add a domain in the web interface under "E-Mail > Configuration > Domains".
 Somethings like this makes sense:
@@ -180,7 +180,7 @@ Somethings like this makes sense:
 - max. mailbox quota: 17240 (basically a bit less than your free disk space)
 - domain quota: 17240 (basically a bit less than your free disk space)
 
-![Creating a domain in mailcow](../assets/blog/mailcow-create-domain.png)
+![Creating a domain in mailcow](/assets/blog/mailcow-create-domain.png)
 
 After this, you can go to "E-Mail > Configuration > Mailboxes" and create a first account.
 You can try it out with Delta Chat now.
@@ -191,7 +191,7 @@ In "E-Mail > Configuration > Domains", on the right next to your domain, you can
 "DNS" button. It provides further recommendations for DNS entries which might
 help if you have problems getting your e-mails delivered to other servers.
 
-![Showing DNS settings in Mailcow](../assets/blog/mailcow-dns-settings.png)
+![Showing DNS settings in Mailcow](/assets/blog/mailcow-dns-settings.png)
 
 ## راه‌اندازی mailadm
 

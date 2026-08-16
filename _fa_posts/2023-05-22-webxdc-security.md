@@ -1,7 +1,7 @@
 ---
 title: "آوردن حریم خصوصی E2E به وب: چهارمین حسابرسی امنیتی 😅"
 author: holga
-image: ../assets/blog/2023-05-20-fourth-security-audit.png
+image: /assets/blog/2023-05-20-fourth-security-audit.png
 com_id: 110412649302291193
 date: 2023-05-22
 ---
@@ -16,7 +16,7 @@ date: 2023-05-22
 
 ## وعده حریم خصوصی منحصربه‌فرد اپ‌های وب بدون ردیابی یا پلتفرم
 
-<img src="../assets/logos/webxdc2.png" width="110" style="float:left !important; margin-right:1em;" />
+<img src="/assets/logos/webxdc2.png" width="110" style="float:left !important; margin-right:1em;" />
 برخلاف تلگرام با ربات‌هایش یا WeChat با MiniAppهایش،
 Delta Chat به هرکسی اجازه می‌دهد اپ‌های وب بسازد و در چت به اشتراک بگذارد
 در حالی که **قوی‌ترین وعده حریم خصوصی صنعت** را حفظ می‌کند:
@@ -55,7 +55,7 @@ Delta Chat مرورگرها را کاملاً از انجام هر درخواس�
 وعده حریم خصوصی ما شکسته شد و یک exploit نمونه آن را نمایش داد.
 
 
-<img src="../assets/blog/2023-05-20-fourth-security-audit.png" width="140" style="float:left !important; margin-right:1.0em;" />
+<img src="/assets/blog/2023-05-20-fourth-security-audit.png" width="140" style="float:left !important; margin-right:1.0em;" />
 یک گروه کاری "DISABLE-WEBRTC" از تیممان و متخصصان دوست تشکیل دادیم
 تا به‌طور تکراری کاهش‌ها را برای اجبار ایزولاسیون شبکه webviewها پیاده‌سازی و توسعه دهیم،
 هم برای Chromium و هم برای Webkit/iOS.
@@ -121,7 +121,7 @@ FILL500 [روی اندروید](https://github.com/deltachat/deltachat-android/b
 
 ## DNS-prefetching exploit دیگری را مشخص می‌کند
 
-<img src="../assets/blog/2023-05-20-chrome-sandbox.png" width="140" style="float:right !important; margin-left:0.5em;" />
+<img src="/assets/blog/2023-05-20-chrome-sandbox.png" width="140" style="float:right !important; margin-left:0.5em;" />
 حسابرسان امنیتی Cure53 مسئله دیگری پیدا کردند
 که ما را به تخته طراحی و کلی خارانیدن سر برگرداند:
 Chromium «DNS-prefetching» انجام می‌دهد که هدفش سرعت‌بخشیدن به تجربه مرور
@@ -139,7 +139,7 @@ Chromium «DNS-prefetching» انجام می‌دهد که هدفش سرعت‌�
 
 ## رسیدگی به چهارمین حسابرسی امنیتی برای اجرای ایمن اپ‌های وب
 
-<img src="../assets/blog/2022-07-14-microscope-delta-chat-security-audit.jpg" width="140" style="float:right !important; margin-left:0.5em;" />
+<img src="/assets/blog/2022-07-14-microscope-delta-chat-security-audit.jpg" width="140" style="float:right !important; margin-left:0.5em;" />
 [حسابرسی امنیتی Cure53 درباره اپ‌های webxdc](https://public.opentech.fund/documents/XDC-01-report_2_1.pdf)
 پنج مسئله «بالا» و دو مسئله «info» در انتشارهای فوریه ما شناسایی کرد.
 اینجا خلاصه‌ای از مسائل و لینک به رفع‌هایمان ارائه می‌دهیم:
@@ -194,7 +194,7 @@ Chromium «DNS-prefetching» انجام می‌دهد که هدفش سرعت‌�
 
 ### مرورگرها: لطفاً دستور W3C "WEBRTC: block" را پیاده‌سازی کنید
 
-<img src="../assets/logos/w3c_home.svg" width="170" style="float:left ; margin-right:0.5em;" />
+<img src="/assets/logos/w3c_home.svg" width="170" style="float:left ; margin-right:0.5em;" />
 
 پلتفرم‌هایی که صفحات یا اپ‌های وب سرو می‌کنند باید به کل
 زنجیره تأمین وابستگی‌های JavaScript اعتماد کنند اگر نمی‌خواهند
@@ -230,7 +230,7 @@ WebRTC CSP به webxdc و برنامه‌ها و پلتفرم‌های web2 را
 
 ### شاید استفاده از موتورهای Firefox کمکمان کند؟
 
-<img src="../assets/blog/2023-05-20-allchrome.png" width="270" style="float:right; margin-left:0.5em;" />
+<img src="/assets/blog/2023-05-20-allchrome.png" width="270" style="float:right; margin-left:0.5em;" />
 
 اپ‌های Delta Chat از webviewهای Firefox استفاده نمی‌کنند که می‌توانند مستقیم پیکربندی شوند
 تا WebRTC را با تنظیم `media.peerconnection.enabled = false` در `about:config` غیرفعال کنند.
@@ -247,7 +247,7 @@ Firefox می‌تواند DNS-prefetching کند اما باز هم خوشبخت
 
 ### ترکیب موتور Servo رستی با core رستی Delta Chat؟
 
-<img src="../assets/logos/servo.png" width="140" style="float:left !important; margin-right:0.5em;" />
+<img src="/assets/logos/servo.png" width="140" style="float:left !important; margin-right:0.5em;" />
 مثل بسیاری از توسعه‌دهندگان دیگر که منتقد سلطه گوگل بر مرورگرها هستند
 از این‌که موزیلا تیم [Servo](https://servo.org/) خود را رها کرد ناراحت شدیم.
 اما اخیراً [Servo دوباره جان می‌گیرد](https://servo.org/blog/2023/02/03/servo-2023-roadmap/)

@@ -2,7 +2,7 @@
 title: انتشارهای جدید اندروید با OAUTH2 و تعامل بهتر با ایمیل
 author: holga
 date: 2019-03-14
-image: ../assets/blog/2019-02-oauth2-confirm.png
+image: /assets/blog/2019-02-oauth2-confirm.png
 com_id: 101760964064503757
 ---
 
@@ -18,8 +18,8 @@ com_id: 101760964064503757
 
 ## ورود بدون رمز برای GMail و Yandex
 
-<img style="float: right; margin: 10px;" src="../assets/blog/2019-02-oauth2-confirm.png" width="200px"/>
-<img style="float: right; margin: 10px;" src="../assets/blog/2019-02-oauth2-ask.png" width="200px"/> 
+<img style="float: right; margin: 10px;" src="/assets/blog/2019-02-oauth2-confirm.png" width="200px"/>
+<img style="float: right; margin: 10px;" src="/assets/blog/2019-02-oauth2-ask.png" width="200px"/> 
 
 حالا می‌توانید حساب ایمیل موجودتان را بدون ارائهٔ
 رمز به Delta پیکربندی کنید و دیگر نیازی به فعال‌کردن «less secure apps»
@@ -39,7 +39,7 @@ yandex.ru، yandex.com و yandex.ua پشتیبانی می‌شود. دیگر ن�
 
 ## درخواست‌های مخاطب ساده‌شده
 
-<img width="200px" style="margin: 10px; float: right;" src="../assets/blog/classic-emails-setting.png"> 
+<img width="200px" style="margin: 10px; float: right;" src="/assets/blog/classic-emails-setting.png"> 
 
 با Delta Chat اگر آدرس ایمیل کسی را بدانید می‌توانید به او پیام دهید.
 آن‌ها می‌توانند با اپ ایمیل استاندارد خود بخوانند و پاسخ دهند بدون

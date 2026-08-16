@@ -2,7 +2,7 @@
 title: جایگزینی پلتفرم‌های میلیاردرگونه با فایل‌های ZIP
 author: olgax
 date: 2025-01-23
-image: ../assets/blog/2025-01-pushicon.png
+image: /assets/blog/2025-01-pushicon.png
 com_id: 113877745572056794
 ---
 
@@ -13,7 +13,7 @@ com_id: 113877745572056794
 استدلالاً نقش بزرگی در تولید میلیاردرهای فناوری
 با تمرکز احتمالاً بی‌سابقه قدرت و پول امروز بازی کردند.
 
-<img alt="three spidermen pointing to each other, respectively labeled with 'messenger devs', 'webxdc app devs' and 'web app users'" src="../assets/blog/2025-01-spider3.jpg" width="360" style="float:right; margin-left:1em;" />
+<img alt="three spidermen pointing to each other, respectively labeled with 'messenger devs', 'webxdc app devs' and 'web app users'" src="/assets/blog/2025-01-spider3.jpg" width="360" style="float:right; margin-left:1em;" />
 همراه با پیام‌رسان‌های XMPP [Cheogram](https://cheogram.com) و [Monocles](https://monocles.eu)،
 و با حمایت بسیاری از متخصصان مشارکت‌کننده در پس‌زمینه،
 ما به‌صورت بازیگوشانه به چالش پلتفرم‌های بدون-میلیاردر با
@@ -51,7 +51,7 @@ com_id: 113877745572056794
 
 ## کشف یکپارچه و روان اپ webxdc
 
-![screenshot of new web app store view on a desktop browser](../assets/blog/2025-01-browser-store.png)
+![screenshot of new web app store view on a desktop browser](/assets/blog/2025-01-browser-store.png)
 مجموعه curated از اپ‌ها در [https://webxdc.org/apps](https://webxdc.org/apps) در دسترس است که توسط Jag Talon،
 طراح frontend سابق DuckDuckGo، به‌طور کامل از نظر UX/UI روان شد.
 صفحه وب ایستایی است که جستجوی «tool» و «game»
@@ -60,7 +60,7 @@ com_id: 113877745572056794
 تولیدشده توسط commitها به [مخزن ارسال codeberg](https://codeberg.org/webxdc/xdcget/).
 هر کسی می‌تواند pipeline curation خودش را اجرا کند و [رابط وب را دوباره استفاده کند](https://github.com/webxdc/website/tree/main/website/apps).
 
-![view on input field after 'attach' action with the 'app' selection circled](../assets/blog/2025-01-appattach.jpg)
+![view on input field after 'attach' action with the 'app' selection circled](/assets/blog/2025-01-appattach.jpg)
 نمای وب جدید «app-store» webxdc طوری طراحی شد که خوب با
 پیام‌رسان‌های پشتیبان webxdc از طریق اقدام «attach-app» فیلد ورودی پیام چت یکپارچه شود.
 جدا از Cheogram، Monocles و اپ‌های اصلی Delta Chat،
@@ -79,7 +79,7 @@ com_id: 113877745572056794
 
 ## اپ‌های webxdc می‌توانند اعلان فوری ایجاد کنند
 
-![notification showing that it's Hocuri's turn to make a move](../assets/blog/2025-01-chess-noti.jpg)
+![notification showing that it's Hocuri's turn to make a move](/assets/blog/2025-01-chess-noti.jpg)
 
 ما به‌طور جمعی مکانیزم اعلان جدید webxdc را مشخص و پیاده‌سازی کردیم تا اپ‌هایی مانند
 [Chess](https://webxdc.org/apps/#arcanecircle-chess) بتوانند اعلان سطح سیستم بین کاربران اپ ایجاد کنند یعنی «نوبت توست»،
@@ -91,12 +91,12 @@ com_id: 113877745572056794
 [مشخصات `webxdc.selfAddr`](https://webxdc.org/docs/spec/selfAddr_and_selfName.html#selfaddr)
 جزئیات دامنه هویت جدید با دقت طراحی‌شده «به‌ازای اپ» را توصیف می‌کند.
 
-![view on a chat where a chess-app challenge is arranged](../assets/blog/2025-01-chess-setup.png)
+![view on a chat where a chess-app challenge is arranged](/assets/blog/2025-01-chess-setup.png)
 
 
 ## اپ‌های webxdc می‌توانند محدودیت‌های نرخ ارسال را بپرسند
 
-![view on an editor-app showing information about upcoming "DC OFFDEM/FOSDEM logistics](../assets/blog/2025-01-editor.png)
+![view on an editor-app showing information about upcoming "DC OFFDEM/FOSDEM logistics](/assets/blog/2025-01-editor.png)
 پیام‌رسان‌ها و سرورهای انتقال مختلف «محدودیت‌های نرخ ارسال» متفاوتی دارند،
 یعنی چند پیام در بازه زمانی مجاز به ارسال است،
 و چند بایت یک به‌روزرسانی اپلیکیشن می‌تواند حمل کند.
@@ -111,7 +111,7 @@ com_id: 113877745572056794
 
 ## اپ‌های webxdc می‌توانند روی صفحه اصلی موبایل قرار گیرند
 
-![Webxdc Apps on Android and iOS home screens](../assets/blog/2025-01-homescreen.png)
+![Webxdc Apps on Android and iOS home screens](/assets/blog/2025-01-homescreen.png)
 
 روی گوشی‌های Delta Chat Android و iOS اکنون می‌توانید اپ webxdc در حال اجرا را به صفحه اصلی اضافه کنید.
 زدن اپ webxdc روی صفحه اصلی موبایل مستقیماً آن را شروع می‌کند،
@@ -133,7 +133,7 @@ com_id: 113877745572056794
 ثبت‌نام، لاگین و غیره اجرا کنید چه؟
 اینجا چند نامزد بامزه فایل zip جایگزینی-پلتفرم-VC هست.
 
-![View on the app store entry of the new Split Bill app](../assets/blog/2025-01-splitbillmeta.png)
+![View on the app store entry of the new Split Bill app](/assets/blog/2025-01-splitbillmeta.png)
 
 [Split Bill](https://webxdc.org/apps/#jagtalon-splitbill)
 به همه در گروه چت اجازه می‌دهد «هزینه‌ها» را ثبت کنند و نمای «تراز»
@@ -148,7 +148,7 @@ Split Bill عمداً UI پایه ارائه می‌دهد.
 تکامل دهید تا هنگام سازماندهی حمایت پولی برای افراد نیازمند به حسابداری کمک کند؟
 
 
-![View on the app store entry of the Shopping List app](../assets/blog/2025-01-shopping1.png)
+![View on the app store entry of the Shopping List app](/assets/blog/2025-01-shopping1.png)
 
 [Shopping List](https://webxdc.org/apps/#shoppinglist)
 به خانواده‌ها، دوستان و سایر جمع‌ها اجازه می‌دهد به‌راحتی خرید روزانه را تنظیم کنند.
@@ -159,7 +159,7 @@ Split Bill عمداً UI پایه ارائه می‌دهد.
 حتی «حالت تاریک» و آیکونی برای غیرفعال/فعال کردن «اعلان‌های چت»
 وقتی لیست-کار-خرید عوض می‌شود وجود دارد.
 
-![View on the app store entry of the Todo List app](../assets/blog/2025-01-todolist.png)
+![View on the app store entry of the Todo List app](/assets/blog/2025-01-todolist.png)
 
 کی لیست‌کارها را دوست ندارد، بلای وجود مدرن؟
 حالا می‌توانید آن‌ها را قشنگ در گروه چت انجام دهید.
@@ -167,7 +167,7 @@ Split Bill عمداً UI پایه ارائه می‌دهد.
 یکی از اولین اپ‌های webxdc در ۲۰۲۳.
 
 
-![View on the app store entry of the Wonster app](../assets/blog/2025-01-wonster.png)
+![View on the app store entry of the Wonster app](/assets/blog/2025-01-wonster.png)
 
 [Wonster](https://webxdc.org/apps/#arcanecircle-wonster)
 چالش پازل روزانه محبوب خانوادگی است.
@@ -176,7 +176,7 @@ Split Bill عمداً UI پایه ارائه می‌دهد.
 
 ## اشتراک‌گذاری «نرم‌افزار تمام‌شده» می‌تواند دوباره چیز باشد!
 
-![View of a CD-ROM from 1991, with "So much Shareware!" printed on it](../assets/blog/2025-01-shareware.jpg)
+![View of a CD-ROM from 1991, with "So much Shareware!" printed on it](/assets/blog/2025-01-shareware.jpg)
 
 توسعه‌دهندگان اپ webxdc ممکن است اپ را به‌مرور بهبود دهند یا ممکن است روزی تمام کنند.
 مشخصات webxdc هدف دارد سازگاری بلندمدت به عقب فراهم کند.
@@ -201,7 +201,7 @@ Split Bill عمداً UI پایه ارائه می‌دهد.
 
 ## سپاس از NLNET و NGI برای حمایت و چشم‌اندازشان!
 
-<img alt="NLNet Logo" src="../assets/logos/logo_nlnet.svg" width="140" style="float:right; margin-left:1em;" />
+<img alt="NLNet Logo" src="/assets/logos/logo_nlnet.svg" width="140" style="float:right; margin-left:1em;" />
 بیشتر تلاش‌های توصیف‌شده بالا ممکن شد
 با چشم‌انداز و حمایت [بودجه‌های مدیریت‌شده توسط NLnet](https://nlnet.nl/)،
 با حمایت مالی برنامه

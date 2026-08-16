@@ -2,7 +2,7 @@
 title: Play Store، OAuth2 و بیشتر از صحنهٔ توسعه
 author: bjoern
 date: 2019-02-20
-image: ../assets/blog/2019-02-oauth2-ask.png
+image: /assets/blog/2019-02-oauth2-ask.png
 com_id: 101635660248860238
 ---
 
@@ -40,7 +40,7 @@ OAuth2 در حال حاضر برای آدرس‌های gmail.com و googlemail.c
 
 راه‌اندازی جدید این‌طور به نظر می‌رسد:
 
-<img src="../assets/blog/2019-02-oauth2-ask.png" width="280"> <img src="../assets/blog/2019-02-oauth2-confirm.png" width="280">
+<img src="/assets/blog/2019-02-oauth2-ask.png" width="280"> <img src="/assets/blog/2019-02-oauth2-confirm.png" width="280">
 
 OAuth2 را طوری پیاده کرده‌ایم که از کتابخانه‌های گوگل مستقل بمانیم،
 پس خود اپ هنوز پاک است.

@@ -1,12 +1,12 @@
 ---
 title: Delta Chat 1.0 با قابلیت‌های جدید، مقاوم‌تر، سریع‌تر و امن‌تر
 author: compl4xx, holga, janka (drawing), treefit (rust-delta)
-image: ../assets/blog/delta-xmas.jpg
+image: /assets/blog/delta-xmas.jpg
 com_id: 103341314835477235
 date: 2019-12-18
 ---
 
-<img src="../assets/blog/delta-xmas.jpg" width="150" style="float: left; margin: 10px;display: block;" /> 
+<img src="/assets/blog/delta-xmas.jpg" width="150" style="float: left; margin: 10px;display: block;" /> 
 **پس از ماه‌ها کار سخت، تازه سری انتشارهای [Delta Chat 1.0
 برای فروشگاه Google Play](https://play.google.com/store/apps/details?id=chat.delta) را
 آغاز کردیم، با بهبودهای ملموس فراوان. سپاس از بسیاری از توسعه‌دهندگان، آزمایش‌کنندگان، مترجمان و
@@ -17,7 +17,7 @@ date: 2019-12-18
 
 ## تصاویر پروفایل
 
-<img src="../assets/blog/screenshots/2019-12-17-delta-chat-google-play-release-chat-list-light.png" width="180"
+<img src="/assets/blog/screenshots/2019-12-17-delta-chat-google-play-release-chat-list-light.png" width="180"
 style="float: right; margin: 10px;display: block;box-shadow: 5px 5px 2px #777;" /> 
 
 یکی از چیزهایی که Delta Chat را خیلی زیباتر می‌کند **تصاویر پروفایل** است. یا دست‌کم
@@ -36,7 +36,7 @@ style="float: right; margin: 10px;display: block;box-shadow: 5px 5px 2px #777;" 
 
 ## نمایش ایمیل‌های کلاسیک به‌عنوان درخواست مخاطب
 
-<img src="../assets/blog/screenshots/2019-12-19-delta-chat-google-play-release-show-classic-emails-all.png" width="180" 
+<img src="/assets/blog/screenshots/2019-12-19-delta-chat-google-play-release-show-classic-emails-all.png" width="180" 
 style="float: right; margin: 10px;display: block;box-shadow: 5px 5px 2px #777;" /> 
 
 بسیاری از کاربران Delta از پیام‌رسان برای همه ایمیل‌هایشان استفاده می‌کنند، نه فقط برای چت.
@@ -50,7 +50,7 @@ style="float: right; margin: 10px;display: block;box-shadow: 5px 5px 2px #777;" 
 
 ## چت دستگاه - اطلاعات Delta مستقیم روی گوشی شما
 
-<img src="../assets/blog/screenshots/2019-12-17-delta-chat-google-play-release-device-chat-light-shorter.png" width="180" style="float: left; margin: 1em;display: block;box-shadow: 5px 5px 2px #777;" /> 
+<img src="/assets/blog/screenshots/2019-12-17-delta-chat-google-play-release-device-chat-light-shorter.png" width="180" style="float: left; margin: 1em;display: block;box-shadow: 5px 5px 2px #777;" /> 
 
 با نسخه جدید اندروید برای فروشگاه Google Play، کاربران اطلاعات مهم را
 مستقیم به‌صورت چت دریافت می‌کنند.
@@ -68,7 +68,7 @@ Delta Chat در استفاده از منابع سیستم خیلی کارآمد 
 
 ## مقاومت، سرعت و امنیت بهتر
 
-<img src="../assets/blog/rust-delta.png" width="180" style="float: right; margin: 10px;display: block;" /> 
+<img src="/assets/blog/rust-delta.png" width="180" style="float: right; margin: 10px;display: block;" /> 
 
 
 سیستم هسته‌ای که همه اپ‌های Delta Chat استفاده می‌کنند حالا

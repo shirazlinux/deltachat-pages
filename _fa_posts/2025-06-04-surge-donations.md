@@ -2,7 +2,7 @@
 title: "موج بزرگ کاربران و تأمین مالی برای مقیاس غیرمتمرکز"
 author: olgax
 date: 2025-06-04
-image: ../assets/blog/reclaim.jpg
+image: /assets/blog/reclaim.jpg
 com_id: 114624988283739502
 ---
 
@@ -15,7 +15,7 @@ com_id: 114624988283739502
 
 ## ۵۰۰۰ کاربر جدید در ساعت روی رله پیش‌فرض chatmail
 
-<img alt="Graph about creation of user accounts on default onboarding server last 6 hours" src="../assets/blog/surge-5000-users-per-hour.png" style="max-width: 100%" />
+<img alt="Graph about creation of user accounts on default onboarding server last 6 hours" src="/assets/blog/surge-5000-users-per-hour.png" style="max-width: 100%" />
 
 حقیقت جالب: پس از بعضی تنظیمات عملکرد Dovecot،
 سرور فیزیکی کوچک با
@@ -23,7 +23,7 @@ com_id: 114624988283739502
 
 ## ۱٫۸ میلیون اعلان push گوگل/اپل در روز
 
-<img alt="Graph about push notifications of the last day" src="../assets/blog/2025-06-direct-notifications-per-day.png" style="max-width: 100%" />
+<img alt="Graph about push notifications of the last day" src="/assets/blog/2025-06-direct-notifications-per-day.png" style="max-width: 100%" />
 
 این عدد روزانه پیام‌های ورودی برای کاربران chatmail
 که اپشان را از Google Play یا فروشگاه Apple نصب کرده‌اند بازتاب می‌دهد.
@@ -32,14 +32,14 @@ com_id: 114624988283739502
 
 ## دانلودهای Google Play اندروید از ۵۰۰ هزار گذشت
 
-<img alt="Google Play store showing 500K+ downloads" src="../assets/blog/2025-06-google-play.png" style="max-width: 100%" />
+<img alt="Google Play store showing 500K+ downloads" src="/assets/blog/2025-06-google-play.png" style="max-width: 100%" />
 
 توجه کنید که عموماً F-droid یا سایر منابع غیرگوگل برای نصب اپ‌های Delta Chat را توصیه می‌کنیم
 و فقط حدس نسبتاً آگاهانه‌ای داریم که حداکثر نصف کاربران اندروید از منابع غیرگوگل استفاده می‌کنند.
 
 ## تأمین مالی برای شبکه رله chatmail با مقیاس جهانی
 
-<img src="../assets/logos/chatmail.png" style="width:100px; float:left; clear:both; margin-right:.5em; margin-bottom:.2em;" />
+<img src="/assets/logos/chatmail.png" style="width:100px; float:left; clear:both; margin-right:.5em; margin-bottom:.2em;" />
 
 [رله‌های chatmail](https://chatmail.at/relays) جامعه‌محور زیادی در همه قاره‌ها هستند
 اما بیشتر کاربران جدید رله onboarding پیش‌فرض در آلمان را انتخاب می‌کنند،

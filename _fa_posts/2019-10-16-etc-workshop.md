@@ -1,7 +1,7 @@
 ---
 title: زنان و افراد غیردوگانگی جنسیتی یاد می‌گیرند چگونه سرور ایمیل نصب کنند - Delta Chat در /ETC
 author: compl4xx
-image: ../assets/blog/20191021-delta-chat-etc-workshop-group-photo.jpg
+image: /assets/blog/20191021-delta-chat-etc-workshop-group-photo.jpg
 com_id: 103011213663399684
 date: 2019-10-16
 ---
@@ -26,7 +26,7 @@ Donna و Juga آنجا کارگاهی درباره نصب و نگهداری سر
 مدیریت سرور جادوگری نیست (البته که حرفی هم علیه جادوگری نیست).
 
 ![عکس گروهی از /ETC. ۱۹ نفر به دوربین لبخند می‌زنند، بعضی‌ها شیطنت
-می‌کنند.](../assets/blog/20191021-delta-chat-etc-workshop-group-photo.jpg)
+می‌کنند.](/assets/blog/20191021-delta-chat-etc-workshop-group-photo.jpg)
 
 *برخی از شرکت‌کنندگان /ETC - خیلی سرگرم‌کننده بود.* [(عکس:
 /ETC)](https://eclectictechcarnival.org/etc/2019/athens/communications/group-photo/)
@@ -47,7 +47,7 @@ Donna و Juga آنجا کارگاهی درباره نصب و نگهداری سر
 می‌تواند خطرناک باشد؛ خواه با شریک خشونت‌گر سروکار داشته باشید،
 خواه با شبه‌نظامیان راست‌گرا، یا حمایت عاطفی حساس از نظر حریم خصوصی.
 
-![حیاط پشتی در آتن](../assets/blog/20191021-delta-chat-etc-workshop-athens-backyard.jpg)
+![حیاط پشتی در آتن](/assets/blog/20191021-delta-chat-etc-workshop-athens-backyard.jpg)
 
 *در جایی آرام در آتن ماندیم، با حیاط پشتی زیبایی.*
 
@@ -79,7 +79,7 @@ dovecot را هم نصب کردیم تا بتوانیم سرور ایمیل را
 است، اما سرورهای ایمیل هم البته نیاز به نگهداری دارند.
 
 ![خط فرمان، پروژکت‌شده روی
-دیوار.](../assets/blog/20191022-delta-chat-etc-workshop-projector-command-line.png)
+دیوار.](/assets/blog/20191022-delta-chat-etc-workshop-projector-command-line.png)
 
 *یادگیری نحوه نگاه کردن به پروسه‌های در حال اجرا در طول کارگاه.*
 
@@ -105,7 +105,7 @@ API حساب‌های burner را هم راه‌اندازی کنیم. این ب
 و این بخش مهم تمرکززدایی و توانمندسازی است.
 
 ![فردی که یک کیف فارادی دست‌ساز با نوشته «cyberpunk is now» در دست
-دارد.](../assets/blog/20191021-delta-chat-etc-workshop-faraday-bag.jpg)
+دارد.](/assets/blog/20191021-delta-chat-etc-workshop-faraday-bag.jpg)
 
 *در کارگاه دیگری توانستیم کیف‌های فارادی خودمان را بسازیم. در اصل یک
 حالت پرواز سخت‌افزاری‌اند و خیلی باحال به نظر می‌رسند.*

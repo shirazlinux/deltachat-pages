@@ -2,7 +2,7 @@
 title: "Decentralization Unchained"
 author: bjoern
 date: 2018-10-28
-image: ../assets/blog/decentralization-unchained.jpg
+image: /assets/blog/decentralization-unchained.jpg
 com_id: 100978216804586358
 ---
 
@@ -22,4 +22,4 @@ com_id: 100978216804586358
 
 مشتاق دیدارتان هستیم :)
 
-![Decentralization Unchained logo](../assets/blog/decentralization-unchained.jpg)
+![Decentralization Unchained logo](/assets/blog/decentralization-unchained.jpg)

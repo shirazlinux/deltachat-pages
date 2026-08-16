@@ -34,7 +34,7 @@ Delta Chat یک اپلیکیشن پیام‌رسان فوری، غیرمتمرک
 کشف عمومی مخاطب وجود ندارد؛ _شما_ درباره مخاطبینتان تصمیم می‌گیرید.
 
 - اگر **رو در رو** با دوست یا خانواده‌تان هستید،
-  روی آیکون **QR Code** <img style="vertical-align:middle; height:1.3em; margin:1px" src="../assets/help/qr-icon.png" />
+  روی آیکون **QR Code** <img style="vertical-align:middle; height:1.3em; margin:1px" src="/assets/help/qr-icon.png" />
   در صفحه اصلی بزنید.  
   از طرف چت بخواهید تصویر QR را
   با اپ Delta Chat خودش **اسکن** کند.
@@ -76,7 +76,7 @@ Delta Chat یک اپلیکیشن پیام‌رسان فوری، غیرمتمرک
 
 ### چطور دو تا از دوستانم را به هم معرفی کنم؟
 
-مخاطب اول را با <img style="vertical-align:middle; width:1.0em; margin:1px" src="../assets/help/paperclip.png" alt="گیره"/> **دکمه پیوست → Contact**
+مخاطب اول را با <img style="vertical-align:middle; width:1.0em; margin:1px" src="/assets/help/paperclip.png" alt="گیره"/> **دکمه پیوست → Contact**
 به چت مخاطب دوم وصل کنید.
 می‌توانید یک پیام معرفی کوتاه هم اضافه کنید.
 
@@ -142,11 +142,11 @@ Delta Chat یک اپلیکیشن پیام‌رسان فوری، غیرمتمرک
 - در هر چتی، روی پیام لمس طولانی کنید یا راست‌کلیک کنید و **Save** را انتخاب کنید
 
 - پیام‌های ذخیره‌شده با نماد
-  <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/saved-icon.png" alt="آیکون ذخیره‌شده"/>
+  <img style="vertical-align:middle; width:1.2em; margin:1px" src="/assets/help/saved-icon.png" alt="آیکون ذخیره‌شده"/>
   کنار زمان پیام مشخص می‌شوند
 
 - بعداً چت "Saved Messages" را باز کنید — و پیام‌های ذخیره‌شده را آنجا می‌بینید.
-  با زدن <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/go-to-original.png" alt="آیکون فلش راست"/>
+  با زدن <img style="vertical-align:middle; width:1.2em; margin:1px" src="/assets/help/go-to-original.png" alt="آیکون فلش راست"/>
   می‌توانید به پیام اصلی در چت اصلی برگردید
 
 - در نهایت می‌توانید از "Saved Messages" برای **یادداشت شخصی** هم استفاده کنید — چت را باز کنید، چیزی بنویسید، عکس یا پیام صوتی و غیره اضافه کنید
@@ -159,7 +159,7 @@ Delta Chat یک اپلیکیشن پیام‌رسان فوری، غیرمتمرک
 
 ### نقطه سبز یعنی چه؟
 
-گاهی **نقطه سبز** <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/green-dot.png" alt=""/>
+گاهی **نقطه سبز** <img style="vertical-align:middle; width:1.2em; margin:1px" src="/assets/help/green-dot.png" alt=""/>
 کنار آواتار یک مخاطب می‌بینید.
 یعنی او را در **۱۰ دقیقه اخیر دیده‌اید**،
 مثلاً چون به شما پیام داده یا رسید خواندن فرستاده است.
@@ -170,10 +170,10 @@ Delta Chat یک اپلیکیشن پیام‌رسان فوری، غیرمتمرک
 
 ### تیک‌های کنار پیام‌های ارسالی یعنی چه؟
 
-- **یک تیک** <img style="vertical-align:middle; width:1.5em; margin:1px" src="../assets/help/tick1.png" alt=""/>
+- **یک تیک** <img style="vertical-align:middle; width:1.5em; margin:1px" src="/assets/help/tick1.png" alt=""/>
   یعنی پیام با موفقیت به [رله](#relays) فرستاده شده است.
 
-- **دو تیک**  <img style="vertical-align:middle; width:1.5em; margin:1px" src="../assets/help/tick2.png" alt=""/>
+- **دو تیک**  <img style="vertical-align:middle; width:1.5em; margin:1px" src="/assets/help/tick2.png" alt=""/>
   یعنی مخاطبتان پیام را خوانده است.
 
 در [گروه‌ها](#groups) تیک دوم یعنی حداقل یک عضو گزارش خواندن پیام را فرستاده است.
@@ -186,7 +186,7 @@ Delta Chat یک اپلیکیشن پیام‌رسان فوری، غیرمتمرک
 
 - می‌توانید متن پیام‌هایتان را بعد از ارسال ویرایش کنید.
   برای این کار، روی پیام لمس طولانی کنید یا راست‌کلیک کنید و **Edit**
-  یا <img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/edit-icon.png" alt="آیکون ویرایش"/> را انتخاب کنید.
+  یا <img style="vertical-align:middle; width:1.2em; margin:1px" src="/assets/help/edit-icon.png" alt="آیکون ویرایش"/> را انتخاب کنید.
 
 - اگر پیامی را تصادفی فرستاده‌اید،
   از همان منو **Delete** و سپس **Delete for Everyone** را انتخاب کنید.
@@ -201,8 +201,8 @@ Delta Chat یک اپلیکیشن پیام‌رسان فوری، غیرمتمرک
 
 ### کیفیت رسانه چطور مدیریت می‌شود؟ {#mediaquality}
 
-تصاویر، ویدیوها، فایل‌ها، پیام‌های صوتی و غیره را می‌توان با دکمه <img style="vertical-align:middle; width:1.0em; margin:1px" src="../assets/help/paperclip.png" alt="گیره"/> **پیوست (Attach)**
-یا <img style="vertical-align:middle; width:0.8em; margin:1px" src="../assets/help/mic.png" alt="میکروفون"/> **پیام صوتی (Voice Message)** فرستاد.
+تصاویر، ویدیوها، فایل‌ها، پیام‌های صوتی و غیره را می‌توان با دکمه <img style="vertical-align:middle; width:1.0em; margin:1px" src="/assets/help/paperclip.png" alt="گیره"/> **پیوست (Attach)**
+یا <img style="vertical-align:middle; width:0.8em; margin:1px" src="/assets/help/mic.png" alt="میکروفون"/> **پیام صوتی (Voice Message)** فرستاد.
 
 - به‌طور پیش‌فرض، فشرده‌سازی **تحویل سریع و کارآمد** را تضمین می‌کند که به محدودیت داده و فضای ذخیره‌سازی همه احترام می‌گذارد.
   این برای ارتباط روزمره ایده‌آل است.
@@ -210,7 +210,7 @@ Delta Chat یک اپلیکیشن پیام‌رسان فوری، غیرمتمرک
 - در مناطقی با اتصال ضعیف‌تر،
   می‌توانید فشرده‌سازی بالاتر را از **Settings → Chats → Outgoing Media Quality** انتخاب کنید.
 
-- اگر مشخصاً نیاز دارید رسانه را با **کیفیت اصلی** بفرستید، از <img style="vertical-align:middle; width:1.0em; margin:1px" src="../assets/help/paperclip.png" alt="گیره"/> **Attach → File** در چت استفاده کنید.
+- اگر مشخصاً نیاز دارید رسانه را با **کیفیت اصلی** بفرستید، از <img style="vertical-align:middle; width:1.0em; margin:1px" src="/assets/help/paperclip.png" alt="گیره"/> **Attach → File** در چت استفاده کنید.
   لطفاً از این روش به‌ندرت استفاده کنید — ارسال فایل‌های اصلی مصرف داده شما و همه گیرنده‌های چت را به‌طور قابل‌توجهی بالا می‌برد.
 
 
@@ -298,7 +298,7 @@ Delta Chat یک اپلیکیشن پیام‌رسان فوری، غیرمتمرک
 - اگر عضو هنوز در فهرست مخاطبینتان نیست ولی **رو در رو** با شماست،
   از همان صفحه یک **کد QR** نشان دهید.  
   از طرف چت بخواهید تصویر QR را با اپ Delta Chat خودش اسکن کند؛ با زدن
-  <img style="vertical-align:middle; height:1.3em; margin:1px" src="../assets/help/qr-icon.png" /> روی صفحه اصلی.
+  <img style="vertical-align:middle; height:1.3em; margin:1px" src="/assets/help/qr-icon.png" /> روی صفحه اصلی.
 
 - برای اضافه کردن عضو از **راه دور**،
   روی "Copy" یا "Share" بزنید و **لینک دعوت** را
@@ -353,7 +353,7 @@ Delta Chat یک اپلیکیشن پیام‌رسان فوری، غیرمتمرک
 
 ### اشتراک در یک کانال
 
-- <img style="vertical-align:middle; height:1.3em; margin:1px" src="../assets/help/qr-icon.png" /> **کد QR** را اسکن کنید
+- <img style="vertical-align:middle; height:1.3em; margin:1px" src="/assets/help/qr-icon.png" /> **کد QR** را اسکن کنید
   یا روی **لینک دعوت**ی که از صاحب کانال گرفته‌اید بزنید.
 
 تمام!
@@ -469,9 +469,9 @@ Delta Chat از **تماس صوتی** و **تماس ویدیویی** یک‌به
 
 ### اپ‌های داخل چت را از کجا بگیرم؟
 
-- در یک چت، با <img style="vertical-align:middle; width:1.0em; margin:1px" src="../assets/help/paperclip.png" alt="گیره"/> **دکمه پیوست → Apps**
+- در یک چت، با <img style="vertical-align:middle; width:1.0em; margin:1px" src="/assets/help/paperclip.png" alt="گیره"/> **دکمه پیوست → Apps**
 
-- همچنین می‌توانید [اپ خودتان را بسازید](#create-xdc) و با <img style="vertical-align:middle; width:1.0em; margin:1px" src="../assets/help/paperclip.png" alt="گیره"/> **دکمه پیوست → File** پیوست کنید
+- همچنین می‌توانید [اپ خودتان را بسازید](#create-xdc) و با <img style="vertical-align:middle; width:1.0em; margin:1px" src="/assets/help/paperclip.png" alt="گیره"/> **دکمه پیوست → File** پیوست کنید
 
 
 ### اپ‌های داخل چت چقدر خصوصی‌اند؟
@@ -763,7 +763,7 @@ Delta Chat پیام‌رسان آزاد، متن‌باز و غیرمتمرکز 
 Chatmail از INBOX پیش‌فرض برای رله استفاده می‌کند؛ مطمئن شوید تنظیم ارائه‌دهنده هم همین‌طور است.
 یک پروفایل چت با آدرس ایمیل کلاسیک اجازه می‌دهد پیام‌های رمزنگاری‌نشده بفرستید و بگیرید.
 این پیام‌ها و چت‌هایی که در آن ظاهر می‌شوند با آیکون ایمیل
-<img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="ایمیل"/> علامت می‌خورند.
+<img style="vertical-align:middle; width:1.2em; margin:1px" src="/assets/help/email-icon.png" alt="ایمیل"/> علامت می‌خورند.
 
 
 ### می‌خواهم سرور خودم را برای Delta Chat مدیریت کنم. چه توصیه می‌کنید؟
@@ -843,13 +843,13 @@ Delta Chat هیچ سرور کلید OpenPGP را جست‌وجو، منتشر ی
 اگر به‌جای آن از [سرور ایمیل کلاسیک](#classic-email) استفاده کنید،
 می‌توانید پیام‌ها را با یا بدون رمزنگاری سرتاسری بفرستید و بگیرید.
 پیام‌های بدون رمزنگاری سرتاسری با آیکون ایمیل
-<img style="vertical-align:middle; width:1.2em; margin:1px" src="../assets/help/email-icon.png" alt="ایمیل"/> علامت می‌خورند.
+<img style="vertical-align:middle; width:1.2em; margin:1px" src="/assets/help/email-icon.png" alt="ایمیل"/> علامت می‌خورند.
 
 
 ### تیک سبز در پروفایل مخاطب یعنی چه؟ {#e2eeguarantee}
 
 یک پروفایل مخاطب ممکن است تیک سبز
-<img style="vertical-align:middle; width:1.5em; margin:1px" src="../assets/help/green-checkmark.png" alt="تیک سبز" />
+<img style="vertical-align:middle; width:1.5em; margin:1px" src="/assets/help/green-checkmark.png" alt="تیک سبز" />
 و یک خط "Introduced by" نشان دهد.
 هر مخاطب با تیک سبز یا [اسکن QR](#howtoe2ee) مستقیم با شما داشته
 یا توسط مخاطب دیگری با تیک سبز معرفی شده است.
@@ -1085,7 +1085,7 @@ Delta Chat کلیدهای OpenPGP امن را طبق مشخصات Autocrypt 1.1 
   اتصالات شبکه Delta Chat و هم راه‌اندازی سرور ایمیل قابل‌تکرار
   [توصیه‌شده در این سایت](https://delta.chat/serverguide) را تحلیل کرد.
   می‌توانید بیشتر درباره حسابرسی [در وبلاگمان](https://delta.chat/en/2023-03-27-third-independent-security-audit) بخوانید
-  یا [گزارش کامل را اینجا](../assets/blog/MER-01-report.pdf) بخوانید.
+  یا [گزارش کامل را اینجا](/assets/blog/MER-01-report.pdf) بخوانید.
 
 - ۲۰۲۰، [Include Security](https://includesecurity.com) کتابخانه‌های
   [core](https://github.com/deltachat/deltachat-core-rust/)،
@@ -1099,7 +1099,7 @@ Delta Chat کلیدهای OpenPGP امن را طبق مشخصات Autocrypt 1.1 
   به‌دلایل قابلیت استفاده و سازگاری،
   نمی‌توانیم همه را کاهش دهیم
   و تصمیم گرفتیم توصیه‌های امنیتی به کاربران تهدیدشده ارائه دهیم.
-  می‌توانید [گزارش کامل را اینجا](../assets/blog/2020-second-security-review.pdf) بخوانید.
+  می‌توانید [گزارش کامل را اینجا](/assets/blog/2020-second-security-review.pdf) بخوانید.
 
 - ۲۰۱۹، [Include Security](https://includesecurity.com) کتابخانه‌های
   [PGP](https://github.com/rpgp/rpgp) و
@@ -1109,7 +1109,7 @@ Delta Chat کلیدهای OpenPGP امن را طبق مشخصات Autocrypt 1.1 
   همچنین یک مسئله با شدت متوسط و چند مسئله کم‌شدت‌تر آشکار شد،
   اما راهی برای بهره‌برداری از این آسیب‌پذیری‌ها در پیاده‌سازی Delta Chat نبود.
   با این حال بعضی را بعد از پایان حسابرسی برطرف کردیم.
-  می‌توانید [گزارش کامل را اینجا](../assets/blog/2019-first-security-review.pdf) بخوانید.
+  می‌توانید [گزارش کامل را اینجا](/assets/blog/2019-first-security-review.pdf) بخوانید.
 
 
 ## متفرقه

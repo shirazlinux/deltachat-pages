@@ -2,7 +2,7 @@
 title: Delta Chat شبکه‌سازی Peer-to-Peer بلادرنگ را معرفی می‌کند
 author: olgax,l,r10s,adb,hocuri,jag,simon
 date: 2024-11-20
-image: ../assets/logos/webxdc-centered.png
+image: /assets/logos/webxdc-centered.png
 com_id: 113514874537852340
 ---
 
@@ -36,7 +36,7 @@ com_id: 113514874537852340
 
 ## اپ Pixel: کوچک، offline-first و بلادرنگ
 
-<img src="../assets/blog/2024-11-pixel.jpg" style="width:180px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" alt="pixel1-screenshot" />
+<img src="/assets/blog/2024-11-pixel.jpg" style="width:180px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" alt="pixel1-screenshot" />
 
 [کد منبع اپ pixel](https://codeberg.org/webxdc/pixel/src/commit/8331769a5b3020a11ea789b311585e42c59c123b/script.js) نشان‌داده‌شده در [ویدیوی](https://merlinux.eu/webxdc-realtime-148.mp4) بالا
 
@@ -67,7 +67,7 @@ com_id: 113514874537852340
 
 ## اپ Pong: فقط-بلادرنگ و پیاده‌سازی همگام‌سازی ساعت
 
-<video controls style="width:150px; max-width: 50%;float:right;margin-left:5px;" autoplay muted loop playsinline><source src="../assets/blog/2024-11-pong2.mp4" type="video/mp4"></video>
+<video controls style="width:150px; max-width: 50%;float:right;margin-left:5px;" autoplay muted loop playsinline><source src="/assets/blog/2024-11-pong2.mp4" type="video/mp4"></video>
 [مخزن اپ pong](https://codeberg.org/webxdc/pong/src/branch/main)
 پیاده‌سازی ساده دو-نفره [بازی کلاسیک pong](https://en.wikipedia.org/wiki/Pong) را ارائه می‌دهد.
 از نظر UX ابتدایی است اما «همگام‌سازی ساعت» پایه را پیاده‌سازی می‌کند
@@ -84,7 +84,7 @@ com_id: 113514874537852340
 
 ## ویرایشگر بلادرنگ: موقعیت‌های مکان‌نما و همکاری فوری
 
-<video controls style="width:150px; max-width: 50%;float:right;margin-left:5px;" autoplay muted loop playsinline><source src="../assets/blog/2024-11-realtimeditor.mp4" type="video/mp4"></video>
+<video controls style="width:150px; max-width: 50%;float:right;margin-left:5px;" autoplay muted loop playsinline><source src="/assets/blog/2024-11-realtimeditor.mp4" type="video/mp4"></video>
 [اپ ویرایشگر بلادرنگ](https://codeberg.org/jagtalon/editor)
 ویرایشگر مشارکتی است که می‌تواند مکان‌نماها و تغییرات بلادرنگ را نشان دهد.
 با این حال، مشابه اپ pixel بالا، به‌عنوان اپ offline-first هم رفتار می‌کند.
@@ -102,7 +102,7 @@ com_id: 113514874537852340
 
 ## اپ ترمینال Unix: بلادرنگ با بات چت
 
-<video controls style="width:150px; max-width: 50%;float:right;margin-left:5px;" autoplay muted loop playsinline><source src="../assets/blog/2024-11-xdcterm2.mp4" type="video/mp4"></video>
+<video controls style="width:150px; max-width: 50%;float:right;margin-left:5px;" autoplay muted loop playsinline><source src="/assets/blog/2024-11-xdcterm2.mp4" type="video/mp4"></video>
 [دموی اپ xdcterm](https://github.com/link2xt/xdcterm) اجازه می‌دهد
 بات چت را در Javascript اجرا کنید و سپس از پروفایل چتتان با آن تماس برقرار کنید.
 بات گروهی می‌سازد که می‌توانید اعضای بیشتری اضافه کنید
@@ -115,7 +115,7 @@ com_id: 113514874537852340
 
 ## Live Chat: چت بلادرنگ داخل چت :)
 
-<video controls style="width:150px; max-width: 50%;float:right;margin-left:5px;clear:both;margin-top:1em;" autoplay muted loop playsinline><source src="../assets/blog/2024-11-livechat2.mp4" type="video/mp4"></video>
+<video controls style="width:150px; max-width: 50%;float:right;margin-left:5px;clear:both;margin-top:1em;" autoplay muted loop playsinline><source src="/assets/blog/2024-11-livechat2.mp4" type="video/mp4"></video>
 [اپ LiveChat](https://github.com/deltazen/live-chat)
 چت موقت با نشانگرهای تایپ بلادرنگ
 بین هر کسی در گروه چت که live chat را شروع کند ارائه می‌دهد.
@@ -130,7 +130,7 @@ com_id: 113514874537852340
 
 ## آماده‌اید، بازیکن دوم!
 
-<img src="../assets/logos/webxdc2.png" style="width:140px; float:left; clear:both; margin-right:3em; margin-bottom:.2em;" alt="Webxdc Logo" />
+<img src="/assets/logos/webxdc2.png" style="width:140px; float:left; clear:both; margin-right:3em; margin-bottom:.2em;" alt="Webxdc Logo" />
 
 برای شروع توسعه اپ webxdc، این خواندنی‌ها را توصیه می‌کنیم:
 
@@ -151,7 +151,7 @@ com_id: 113514874537852340
 ## پس‌زمینه فنی یکپارچه‌سازی Iroh/P2P ما
 
 <a href="https://iroh.computer">
-<img src="../assets/logos/iroh.svg" style="width:150px; float:left; clear:both; margin-right:.5em; margin-bottom:.2em;" alt="Iroh Logo" />
+<img src="/assets/logos/iroh.svg" style="width:150px; float:left; clear:both; margin-right:.5em; margin-bottom:.2em;" alt="Iroh Logo" />
 </a>
 
 تمرکز مشترک با تیم Iroh پشتیبانی قابل‌اعتماد از همه پلتفرم‌ها بوده،
@@ -162,7 +162,7 @@ com_id: 113514874537852340
 ### چگونه شبکه‌سازی P2P خصوصی برقرار می‌شود
 
 <a href="https://github.com/webxdc/webxdc-realtime-check">
-<img src="../assets/blog/2024-11-realtimecheck.png" width="150" style="float:right; margin-left:1em;" />
+<img src="/assets/blog/2024-11-realtimecheck.png" width="150" style="float:right; margin-left:1em;" />
 </a>
 
 فقط اگر اپی را شروع کنید که از
@@ -201,7 +201,7 @@ Delta Chat پیام چت «سیستمی» رمزنگاری‌شده سرتاسر
 
 ### هویت در شبکه P2P موقت است و رمزنگاری forward-secret است
 
-<img src="../assets/blog/two-faces.jpg" width="140" style="float:right; margin-left:1em;" />
+<img src="/assets/blog/two-faces.jpg" width="140" style="float:right; margin-left:1em;" />
 
 Delta Chat از هویت‌های رمزنگاری موقت برای هر پیام‌رسانی P2P استفاده می‌کند.
 وقتی Delta Chat بسته یا توسط سیستم‌عامل متوقف شود،
@@ -251,7 +251,7 @@ Delta Chat آدرس‌های IP را هیچ‌جا ذخیره نمی‌کند
 
 ## سپاس از NLNET و NGI برای حمایت و چشم‌انداز!
 
-<img alt="NLNet Logo" src="../assets/logos/logo_nlnet.svg" width="140" style="float:right; margin-left:1em;" />
+<img alt="NLNet Logo" src="/assets/logos/logo_nlnet.svg" width="140" style="float:right; margin-left:1em;" />
 معرفی API بلادرنگ webxdc ما
 توسط [NLnet](https://nlnet.nl/) پشتیبانی شده،
 که خود توسط برنامه [Next Generation Internet](https://ngi.eu/) کمیسیون اروپا تأمین مالی می‌شود.

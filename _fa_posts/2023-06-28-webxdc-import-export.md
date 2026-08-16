@@ -1,7 +1,7 @@
 ---
 title: اپ‌های WebXDC حالا می‌توانند داده رد و بدل کنند و روی پیام‌رسان‌های دیگر اجرا شوند!
 author: holga, bjoern, adb
-image: ../assets/blog/2023-06-imex-00.jpg
+image: /assets/blog/2023-06-imex-00.jpg
 com_id: 110621944095573330
 date: 2023-06-28
 ---
@@ -11,7 +11,7 @@ date: 2023-06-28
 با انتشارهای Delta Chat 1.38 [دو API جدید WebXDC](https://docs.webxdc.org/spec.html#sendtochat)
 برای **رد و بدل ایمن و راحت داده با سایر ابزارها و اپ‌ها** معرفی کردیم.
 
-<img src="../assets/blog/2023-06-imex-00.jpg" width="240" style="float:right; margin-left:1em;" />
+<img src="/assets/blog/2023-06-imex-00.jpg" width="240" style="float:right; margin-left:1em;" />
 
 برای نمایش و طراحی APIهای جدید یک [اپ وب تقویم cross-platform](https://codeberg.org/webxdc/calendar/) کوچک ساختیم که:
 
@@ -31,14 +31,14 @@ date: 2023-06-28
 می‌توانید [آخرین انتشار اپ Calendar را اینجا دانلود کنید](https://codeberg.org/webxdc/calendar/releases)
 و بعد فایل اپ `.xdc` دانلودشده را به چت "Saved messages"تان (مشترک بین همه دستگاه‌هایتان) یا به هر گروه چتی بفرستید تا اعضای چت هم بازی کنند.
 
-<img src="../assets/blog/2023-06-imex-01.png" width="210" />
-<img src="../assets/blog/2023-06-imex-03.png" width="210" />
+<img src="/assets/blog/2023-06-imex-01.png" width="210" />
+<img src="/assets/blog/2023-06-imex-03.png" width="210" />
 
 به همین شکل، می‌توانید با یک [اپ Draw](https://github.com/webxdc/draw/releases/latest/download/draw.xdc) کوچک هم بازی کنید
 که می‌تواند تصاویر را import و رسم کند و بعد در چت به اشتراک بگذارد.
 
-<img src="../assets/blog/2023-06-imex-04.png" width="200" />
-<img src="../assets/blog/2023-06-imex-05.png" width="200" />
+<img src="/assets/blog/2023-06-imex-04.png" width="200" />
+<img src="/assets/blog/2023-06-imex-05.png" width="200" />
 
 لطفاً توجه کنید که هم اپ‌های Calendar و هم Draw «در حاشیه»
 توسط توسعه‌دهندگان Delta Chat که تخصص‌شان اپ‌های وب نیست ساخته شدند.
@@ -66,7 +66,7 @@ date: 2023-06-28
 
 ## همه خوب و عالی اما پشتیبانی پیام‌رسان‌های دیگر از WebXDC چه؟
 
-<img src="../assets/blog/2023-06-03-cheogram-webxdc.jpg" width="190" style="float:right; margin-left:1em;" />
+<img src="/assets/blog/2023-06-03-cheogram-webxdc.jpg" width="190" style="float:right; margin-left:1em;" />
 
 در ماه‌های اخیر با خوشحالی متوجه شدیم که
 دو پیام‌رسان XMPP اندروید، [Cheogram](https://cheogram.com/) و [Monocles](https://monocles.eu/more/)،
@@ -83,7 +83,7 @@ date: 2023-06-28
 
 ## سنگ‌های پله برای یک «اینترنت نسل بعدی» E2E
 
-<img src="../assets/logos/logo_nlnet.svg" width="230" style="clear: both; float:right; margin-left:1em;" />
+<img src="/assets/logos/logo_nlnet.svg" width="230" style="clear: both; float:right; margin-left:1em;" />
 
 کارمان روی معرفی APIهای I/O جدید برای اپ‌های WebXDC
 از طریق [NLNET Zero Entrust](https://nlnet.nl/entrust/) تأمین مالی شد،

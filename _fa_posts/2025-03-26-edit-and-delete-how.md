@@ -2,7 +2,7 @@
 title: "ویرایش، حذف و ذخیره پیام اکنون در دسترس!"
 author: olgax
 date: 2025-03-26
-image: ../assets/blog/2025-03-edit-msg.jpeg
+image: /assets/blog/2025-03-edit-msg.jpeg
 com_id: 114230232869417282
 ---
 
@@ -34,7 +34,7 @@ com_id: 114230232869417282
 
 ## توانمندسازی حافظه «Saved Messages»
 
-![screenshot showing the new Saved Messages chat feature](../assets/blog/2025-03-saved-msgs-v2.jpeg)
+![screenshot showing the new Saved Messages chat feature](/assets/blog/2025-03-saved-msgs-v2.jpeg)
 
 وقتی پیامی را به چت «Saved Messages» فوروارد می‌کنید
 پیام لینک پرش «>» به پیام اصلی را حفظ می‌کند.
@@ -46,7 +46,7 @@ com_id: 114230232869417282
 
 ## عیش تصحیح غلط املایی: ویرایش پیام‌ها
 
-![screenshot showing the new edit message feature](../assets/blog/2025-03-edit-msg.jpeg)
+![screenshot showing the new edit message feature](/assets/blog/2025-03-edit-msg.jpeg)
 
 وقتی پیامی را انتخاب می‌کنید، اکنون می‌توانید شابلون (اقدام «edit») را بردارید
 و دوباره مثل پیش‌نویس پیام خواهید بود.
@@ -56,7 +56,7 @@ com_id: 114230232869417282
 
 ## حذف پیام‌ها بین دستگاه‌ها
 
-![screenshot showing the new "delete for everyone" feature](../assets/blog/2025-03-delete-msg-for-all.jpeg)
+![screenshot showing the new "delete for everyone" feature](/assets/blog/2025-03-delete-msg-for-all.jpeg)
 
 در گذشته، هر بار که چت یا پیامی را از یک دستگاه حذف می‌کردید
 باید به همه دستگاه‌های دیگر می‌رفتید و فرایند را بارها و بارها تکرار می‌کردید.

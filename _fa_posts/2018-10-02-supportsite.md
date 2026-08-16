@@ -2,7 +2,7 @@
 title: support.delta.chat اکنون کار می‌کند
 author: holger, compl4xx
 date: 2018-10-02
-image: ../assets/blog/support-screenshot.png
+image: /assets/blog/support-screenshot.png
 com_id: 100826269176774074
 ---
 
@@ -21,4 +21,4 @@ issueهای github می‌سازیم و بحث‌های مرتبط انجمن پ
 اهالی DeltaChat روز و شب حضور دارند.
 
   **تصویر صفحه [https://support.delta.chat](https://support.delta.chat)**
-  ![Delta-Desktop](../assets/blog/support-screenshot.png)
+  ![Delta-Desktop](/assets/blog/support-screenshot.png)

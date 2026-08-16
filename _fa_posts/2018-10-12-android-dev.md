@@ -2,14 +2,14 @@
 title: وضعیت android-dev در Delta Chat
 author: daniel, florian, bjoern
 date: 2018-10-12
-image: ../assets/blog/20181012-android-dev.jpg
+image: /assets/blog/20181012-android-dev.jpg
 com_id: 100885292996534052
 ---
 
 در حال حاضر روی یک اپلیکیشن اندروید جدید برای Delta Chat کار می‌کنیم،
 [android-dev](https://github.com/deltachat/deltachat-android-ii/issues).
 
-![Delta-Android-Dev](../assets/blog/20181012-android-dev.jpg)
+![Delta-Android-Dev](/assets/blog/20181012-android-dev.jpg)
 
 اپ جدید رابط کاربری را از نو می‌سازد، اما هسته عمدتاً بدون تغییر می‌ماند؛
 ضمناً همین هسته برای deltachat-desktop و deltachat-ios هم استفاده می‌شود.

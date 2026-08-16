@@ -1,15 +1,15 @@
 ---
 title: کدام ارائه‌دهنده‌های ایمیل با Delta Chat خوب کار می‌کنند؟ تعداد قابل‌توجهی :)
 author: missytake, jette, holga
-image: ../assets/blog/2022-01-19-eppd-table.png
+image: /assets/blog/2022-01-19-eppd-table.png
 com_id: 107655069129440088
 date: 2022-01-16
 ---
 
 در چند ماه گذشته حدود ۲۰ ارائه‌دهنده بین‌المللی ایمیل را بر اساس [پژوهش قبلی‌مان درباره معیارهای مقایسه](https://delta.chat/en/2021-09-11-eppd-provider-criteria) مقایسه کردیم. این تلاش‌ها بخشی از پروژه [EPPD](https://dapsi.ngi.eu/hall-of-fame/eppd/) ما بود که توسط اتحادیه اروپا تأمین مالی شد.
 
-<a href="../assets/blog/eppd-comparison-final.pdf">
-    <img src="../assets/blog/2022-01-19-eppd-table.png"
+<a href="/assets/blog/eppd-comparison-final.pdf">
+    <img src="/assets/blog/2022-01-19-eppd-table.png"
          style="border-width: 1px; border-color: grey; border-style: solid;"/><br>
     <b>Download</b> provider comparison table.
 </a>

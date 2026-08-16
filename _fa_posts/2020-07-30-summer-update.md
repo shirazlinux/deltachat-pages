@@ -1,7 +1,7 @@
 ---
 title: انتشارها، پیام‌های ناپدیدشونده و چت‌های ویدئویی
 author: bjoern
-image: ../assets/blog/2020-07-scan-videochat-provider.jpg
+image: /assets/blog/2020-07-scan-videochat-provider.jpg
 com_id: 104614332734673769
 date: 2020-07-30
 ---
@@ -40,7 +40,7 @@ _«همچنین، این چطور با رویکرد غیرمتمرکزمان ج�
 همراه با گروه‌های کاربری و آزمایش‌کنندگان مختلف،
 و با هدایت پژوهش UX و مصاحبه‌ها.
 
-<img src="../assets/blog/2020-07-scan-videochat-provider.jpg" width="320" style="float:right; clear:both; margin-left:1em; margin-bottom:.2em;" alt="" />
+<img src="/assets/blog/2020-07-scan-videochat-provider.jpg" width="320" style="float:right; clear:both; margin-left:1em; margin-bottom:.2em;" alt="" />
 
 پس - **تصمیم با کاربر است که از کدام ارائه‌دهنده چت ویدئویی استفاده کند.**
 
@@ -54,7 +54,7 @@ Delta Chat درباره ارائه‌دهنده انتخاب‌شده خیلی �
 کاربر می‌تواند از هر نمونه‌ای استفاده کند که نام اتاق را در URL داشته باشد، از جمله سرویس‌های
 معروفی مثل jitsi، talky.io، appear.in و خیلی‌های دیگر.
 
-<img src="../assets/blog/2020-07-videochat-invite2.png" width="220" style="float:right; clear:both; margin-left:1em; margin-bottom:.2em;" alt="" />
+<img src="/assets/blog/2020-07-videochat-invite2.png" width="220" style="float:right; clear:both; margin-left:1em; margin-bottom:.2em;" alt="" />
 
 ما باور داریم تمرکززدایی گسترده سرویس‌های چت ویدئویی
 برای حریم خصوصی کلی ایده خوبی است.
@@ -83,7 +83,7 @@ _چت‌های ویدئویی را می‌توان از Android 1.12 و Desktop 
 قابلیت جدید دیگر در همه نسخه‌های اخیر Delta Chat روی همه پلتفرم‌ها
 _پیام‌های ناپدیدشونده_ است، شبیه به پیشنهاد پیام‌رسان Signal.
 
-<img src="../assets/blog/2020-07-disappearing-options.png" width="250" style="float:left; clear:both; margin-right:1em; margin-bottom:.2em;" alt="" />
+<img src="/assets/blog/2020-07-disappearing-options.png" width="250" style="float:left; clear:both; margin-right:1em; margin-bottom:.2em;" alt="" />
 
 وقتی قابلیت در تنظیمات فعال شود،
 هر کاربر می‌تواند تصمیم بگیرد همه پیام‌های بعدی ناپدید شوند.

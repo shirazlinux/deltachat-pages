@@ -1,7 +1,7 @@
 ---
 title: Delta Chat iOS در حال رسیدن است!
 author: bjoern, paula (screenshots)
-image: ../assets/blog/2021-02-04-context-menu-small.jpg
+image: /assets/blog/2021-02-04-context-menu-small.jpg
 com_id: 105684557150850129
 date: 2021-02-04
 ---
@@ -40,7 +40,7 @@ _Delta Chat iOS_
 چرا توسعه UI بومی برای اپ‌های روزمره مثل پیام‌رسان‌ها حاکم است -
 فقط _بهتر به نظر می‌رسند، حس می‌شوند و کار می‌کنند_ نسبت به مصالحه‌های مستقل از پلتفرم.
 
-![تصاویر منوهای زمینه iOS](../assets/blog/2021-02-04-context-menu.png)
+![تصاویر منوهای زمینه iOS](/assets/blog/2021-02-04-context-menu.png)
 
 
 ### ارسال تصاویر با متن و ویرایش تصاویر
@@ -62,7 +62,7 @@ _Delta Chat iOS_
   برای فعال کردن ویرایش، از **دکمه ویرایش**
   در گوشه بالا-راست پیش‌نمایش استفاده کنید.
 
-![تصاویر گزینه‌های ارسال تصویر iOS](../assets/blog/2021-02-04-edit-image.png)
+![تصاویر گزینه‌های ارسال تصویر iOS](/assets/blog/2021-02-04-edit-image.png)
 
 ### دیگر چه؟
 

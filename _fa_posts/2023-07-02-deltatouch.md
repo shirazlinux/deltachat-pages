@@ -1,16 +1,16 @@
 ---
 title: معرفی DeltaTouch، کلاینت جدید ساخته‌شده توسط جامعه برای Ubuntu Touch
 author: lk108
-image: ../assets/blog/2023-07-openstore-badge.png
+image: /assets/blog/2023-07-openstore-badge.png
 com_id: 110650443882930357
 date: 2023-07-02
 ---
 
 سلام، من Lothar معروف به [lk108](https://social.tchncs.de/@lk108) هستم. مهمان امروز وبلاگم و خوشحالم DeltaTouch را معرفی کنم، یک کلاینت شخص‌ثالث مبتنی بر deltachat-core-rust برای سیستم‌عامل موبایل [Ubuntu Touch](https://ubports.com) (UT). اپ تازه [در OpenStore منتشر شده](https://open-store.io/app/deltatouch.lotharketterer) برای هر دو کانال xenial و focal از UT. این‌طور به‌نظر می‌رسد:
 
-<img src="../assets/blog/2023-07-chatlist.png" style="width:230px;" alt="" />
-<img src="../assets/blog/2023-07-surudark.png" style="width:230px;" alt="" />
-<img src="../assets/blog/2023-07-ambiance.png" style="width:230px;" alt="" />
+<img src="/assets/blog/2023-07-chatlist.png" style="width:230px;" alt="" />
+<img src="/assets/blog/2023-07-surudark.png" style="width:230px;" alt="" />
+<img src="/assets/blog/2023-07-ambiance.png" style="width:230px;" alt="" />
 
 ## قابلیت‌ها
 
@@ -62,7 +62,7 @@ date: 2023-07-02
 
 جنبه خیلی مهم این بود که حتی وقتی نمی‌دانستم موضوع خاصی را چطور مدیریت کنم، همیشه می‌توانستم روی جامعه Delta Chat و UT AppDev حساب کنم. فریاد سپاس به [Simon (treefit)](https://fosstodon.org/@treefit)، link2xt و [adbenitez](https://mastodon.social/@adbenitez) از Delta و Maciek، dobey و Jonatan از جامعه UT برای کمک دوستانه و شایسته‌شان، خیلی قدردانم! ممنون همچنین از [Marko](https://kanoa.de/@playforvoices) برای آزمایش و پیشنهادهای ارزشمند.
 
-<img src="../assets/blog/2023-07-deltatouch.png" style="width:230px;" alt="" />
+<img src="/assets/blog/2023-07-deltatouch.png" style="width:230px;" alt="" />
 
 برای جمع‌بندی این سفر، حدود سپتامبر ۲۰۲۲ اولین قدم‌ها را با libdeltachat برداشتم. در تعطیلات کریسمس ۲۰۲۲، توسعه DeltaTouch واقعاً سرعت گرفت. از آن به بعد تقریباً هر روز رویش کار می‌کردم. زمان را ثبت نکردم، اما به‌طور متوسط، احتمالاً دو ساعت در روز کاری — گاهی کمتر، اما خیلی بیشتر در آخر هفته‌ها. حدس تقریبی‌ام این است که تا حالا حدود ۵۰۰ ساعت طول کشیده.
 

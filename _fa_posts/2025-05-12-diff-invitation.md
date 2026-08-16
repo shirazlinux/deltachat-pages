@@ -2,7 +2,7 @@
 title: "دعوت DIFF ۷–۱۷ ژوئن"
 author: olgax
 date: 2025-05-12
-image: ../assets/logos/kap-logo.jpg
+image: /assets/logos/kap-logo.jpg
 com_id: 114494151406863516
 ---
 
@@ -58,7 +58,7 @@ DIFF همچنین به‌عنوان بستر آزمایشی برای تنظیم 
 
 ## سپاس از Wau-Holland Stiftung
 
-![Logo of Wau-Holand Stiftung](../assets/logos/WHS-Logo.RAL5002.svg)
+![Logo of Wau-Holand Stiftung](/assets/logos/WHS-Logo.RAL5002.svg)
 
 سپاسگزار حمایت [Wau-Holland Stiftung](https://wauland.de) هستیم
 که موافقت کرد اجاره مکان و کمک‌هزینه سفر را تأمین مالی کند. بسیار سپاس!

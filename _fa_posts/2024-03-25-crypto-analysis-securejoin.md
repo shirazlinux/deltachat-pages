@@ -2,7 +2,7 @@
 title: تقویت رمزنگاری سرتاسری تضمین‌شده بر اساس تحلیل امنیتی پژوهشگران ETH
 author: holga, link2xt
 date: 2024-03-25
-image: ../assets/blog/green-check-chain.png
+image: /assets/blog/green-check-chain.png
 com_id: 112156902140296303
 ---
 

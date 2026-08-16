@@ -1,11 +1,11 @@
 ---
 title: افکندن نوری بر بات‌های Delta Chat
 author: pabz, Jo, Lotta
-image: ../assets/blog/2020-03-26-bots-1.jpg
+image: /assets/blog/2020-03-26-bots-1.jpg
 date: 2020-03-26
 ---
 
-<img src="../assets/blog/2020-03-26-bots-1.jpg" width="270" style="float: right; margin: 10px;display: block;" alt='A bot-like lego figurine, built by Lotta' title="Lotta's bot in the spotlight" /> 
+<img src="/assets/blog/2020-03-26-bots-1.jpg" width="270" style="float: right; margin: 10px;display: block;" alt='A bot-like lego figurine, built by Lotta' title="Lotta's bot in the spotlight" /> 
 *در اصل ساختن و اجرای بات‌های Delta Chat از مدتی پیش ممکن بوده. اما آسان یا خوب مستند نبود.
 در هفته‌های گذشته کمی این را عوض کردیم، و می‌خواهیم با این مطلب آغاز یک اکوسیستم بات‌های Delta Chat را به میدان بیاوریم!*
 
@@ -23,4 +23,4 @@ date: 2020-03-26
 
 بات‌سازی خوش بگذرد! 🤖
 
-<img src="../assets/blog/2020-03-26-bots-2.jpg" width="270" alt='A bot-like lego figurine, built by Jo' title="Jo's bot is a heavy working machine." /> 
+<img src="/assets/blog/2020-03-26-bots-2.jpg" width="270" alt='A bot-like lego figurine, built by Jo' title="Jo's bot is a heavy working machine." /> 

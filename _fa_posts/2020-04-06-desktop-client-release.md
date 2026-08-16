@@ -1,12 +1,12 @@
 ---
 title: انتشار جدید Delta/Desktop برای Windows، macOS و Linux
 author: compl4xx
-image: ../assets/blog/screenshots/2020-01-15-delta-chat-desktop-client-release-group-chat.jpg
+image: /assets/blog/screenshots/2020-01-15-delta-chat-desktop-client-release-group-chat.jpg
 com_id: 103979855131604165
 date: 2020-04-06
 ---
 
-<img src="../assets/blog/screenshots/2020-01-15-delta-chat-desktop-client-release-group-chat.jpg" width="270" style="float: right; margin: 10px;display: block;" /> 
+<img src="/assets/blog/screenshots/2020-01-15-delta-chat-desktop-client-release-group-chat.jpg" width="270" style="float: right; margin: 10px;display: block;" /> 
 **کلاینت دسکتاپ Delta Chat حالا نه فقط روی همه پلتفرم‌های اصلی خوب کار می‌کند. بلکه
 پشتیبانی چندحسابی هم دارد، و حتی بدون دستگاه موبایل قابل استفاده است. اگر آن را همراه با
 انتشارهای فروشگاه اپ برای Android یا iOS استفاده کنید، می‌توانید تجربه چنددستگاهی مناسبی داشته باشید.**
@@ -19,7 +19,7 @@ date: 2020-04-06
 همان پیام‌رسان را استفاده کنند. با Delta Chat می‌توانید به هر کسی با آدرس ایمیل بنویسید.
 به این ترتیب در پایگاه‌های کاربری متعلق به یک شرکت مثل WhatsApp، Signal یا Telegram قفل نمی‌شوید.
 
-![تصویر کلاینت دسکتاپ، جایی که می‌توانید بین حساب‌های مختلف انتخاب کنید.](../assets/blog/screenshots/2020-01-15-delta-chat-desktop-client-release-switch-account.png)
+![تصویر کلاینت دسکتاپ، جایی که می‌توانید بین حساب‌های مختلف انتخاب کنید.](/assets/blog/screenshots/2020-01-15-delta-chat-desktop-client-release-switch-account.png)
 
 *اگر بیش از یک آدرس ایمیل دارید، می‌توانید بینشان جابه‌جا شوید.*
 
@@ -29,7 +29,7 @@ date: 2020-04-06
 بسیاری از توسعه‌دهندگان، آزمایش‌کنندگان، مترجمان و مشارکت‌کنندگانی که این انتشار را
 ممکن کردند. اینجا یک نمای کلی سریع:
 
-<img src="../assets/blog/screenshots/2020-01-15-delta-chat-desktop-client-release-search-contacts.jpg" width="250" style="float: right; margin: 10px;display: block;" /> 
+<img src="/assets/blog/screenshots/2020-01-15-delta-chat-desktop-client-release-search-contacts.jpg" width="250" style="float: right; margin: 10px;display: block;" /> 
 - **راهنمای درون‌اپ:** بعد از اینکه [در اندروید پیاده‌سازی شد](2020-03-06-delta-1.2)،
   حالا می‌توانید صفحه راهنما را در کلاینت دسکتاپ هم بخوانید. با فشردن
   F1 بازش می‌کنید.
@@ -65,7 +65,7 @@ date: 2020-04-06
   «چندخطی» حاوی چند پاراگراف را راحت می‌کند؛ در این حالت باید همچنین
   تنظیم «نمایش ایمیل‌های کلاسیک» را روی «همه» بگذارید تا هیچ‌کدام را از دست ندهید.
 
-![تصویر کلاینت دسکتاپ؛ می‌توانید بین تصاویر پس‌زمینه مختلف انتخاب کنید.](../assets/blog/screenshots/2020-01-15-delta-chat-desktop-client-release-background-image.jpg)
+![تصویر کلاینت دسکتاپ؛ می‌توانید بین تصاویر پس‌زمینه مختلف انتخاب کنید.](/assets/blog/screenshots/2020-01-15-delta-chat-desktop-client-release-background-image.jpg)
 
 ## Delta را همزمان با اپ Android یا iOS استفاده کنید!
 
@@ -95,6 +95,6 @@ date: 2020-04-06
 توجه کنید که ممکن است هشداری ببینید که می‌گوید Delta Chat یک اپ رسمی نیست، چون
 هنوز گواهی‌های رسمی برای فروشگاه‌های اپ نداریم.
 
-![تصویر کلاینت دسکتاپ: در نمای رسانه می‌توانید همه تصاویر یک چت را یکجا ببینید.](../assets/blog/screenshots/2020-01-15-delta-chat-desktop-client-release-media-view.jpg)
+![تصویر کلاینت دسکتاپ: در نمای رسانه می‌توانید همه تصاویر یک چت را یکجا ببینید.](/assets/blog/screenshots/2020-01-15-delta-chat-desktop-client-release-media-view.jpg)
 
 *می‌توانید همه فایل‌های یک گفتگوی خاص را در نمای رسانه ببینید.*

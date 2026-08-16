@@ -17,6 +17,6 @@ lang: fa
 - IBAN DE86100777770428658900، BIC NORSDE51XXX، صاحب حساب (همیشه ذکر کنید): Björn Petersen
 
 - یا برای انتقال به این حساب، کد زیر را اسکن کنید:  
-  ![اسکن برای انتقال وجه](../assets/donate-via-epc-qr.png)
+  ![اسکن برای انتقال وجه](/assets/donate-via-epc-qr.png)
 
 [سایر راه‌های مشارکت](contribute){: .cta-button}

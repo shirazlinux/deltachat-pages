@@ -1,13 +1,13 @@
-permalink: /en/:year-:month-:day-:title
+permalink: /:year-:month-:day-:title
 
 # show future post, posts might be confusingly hidden through different timezones otherwise
 future: true
 
-# Persian translations of blog posts (see _fa_posts/)
+# Persian translations of blog posts (see _fa_posts/) — published at site root
 collections:
   fa_posts:
     output: true
-    permalink: /fa/:year-:month-:day-:title
+    permalink: /:year-:month-:day-:title
 
 # the following lines are to make the option {{ page.is_post }} available, thanks to 
 # https://stackoverflow.com/questions/18675610/jekyll-change-layout-if-page-is-a-post
@@ -32,6 +32,12 @@ defaults:
       is_post: true
       lang: fa
       layout: default
+  -
+    scope:
+      path: "fa"
+    values:
+      lang: fa
+      permalink: /:basename
 
 kramdown: 
     auto_ids: true  # auto-generate ID's for headings
@@ -77,6 +83,7 @@ exclude:
   - 38c3.html
   - 39c3.html
   - fosdem26.html
+  - fa/chatmail.html
 
 url: https://deltachat.ir
 lang: fa

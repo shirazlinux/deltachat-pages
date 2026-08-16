@@ -1,7 +1,7 @@
 ---
 title: به‌روزرسانی بزرگ درباره پیشرفت‌های Delta.chat
 author: holger
-image: ../assets/blog/delta-x-sept-2018.png
+image: /assets/blog/delta-x-sept-2018.png
 com_id: 100805055414511499
 date: 2018-09-28
 ---
@@ -18,13 +18,13 @@ date: 2018-09-28
   برای ماه گذشته آمده:
 
   **فعالیت github deltachat-desktop سپتامبر ۲۰۱۸**
-  ![Delta-Desktop](../assets/blog/delta-desktop-sept-2018.png)
+  ![Delta-Desktop](/assets/blog/delta-desktop-sept-2018.png)
 
   **فعالیت github bindingهای deltachat-node سپتامبر ۲۰۱۸**
-  ![Delta-Core](../assets/blog/delta-node-sept-2018.png)
+  ![Delta-Core](/assets/blog/delta-node-sept-2018.png)
 
   **فعالیت github deltachat-core و bindingهای پایتون سپتامبر ۲۰۱۸**
-  ![Delta-Core](../assets/blog/delta-corepy-sept-2018.png)
+  ![Delta-Core](/assets/blog/delta-corepy-sept-2018.png)
 
 - **در چت غیررسمی‌مان** -- با ۴۸۱۴ خط پست‌شده توسط انسان فقط در
   کانال freenode #deltachat در سپتامبر ۲۰۱۸. ضمناً،
@@ -142,7 +142,7 @@ date: 2018-09-28
 و خواب شبانه کنار یک دریاچه دورافتاده ... حتی کسانی که شرکت کردند
 نمی‌توانستند خلاصه کاملی از این هفته بدهند، شرط می‌بندم ;)
 
-![گرافیتی Delta-X](../assets/blog/delta-x-sept-2018.png)
+![گرافیتی Delta-X](/assets/blog/delta-x-sept-2018.png)
 
 یک تلاش قابل‌توجه جامعه آنجا شروع شد که حمایتش می‌کنیم و امیدواریم
 به‌زودی به ثمر برسد: Delta-Dev/Android که از کد UI

@@ -2,16 +2,16 @@
 title: Onboarding فوری و تحویل فوری پیام
 author: holga, r10s, link2xt, simon, xenia, zeitschlag, iequidoo, hocuri, nami, simon, adz, sebi, nico, gerry, hagi
 date: 2024-05-31
-image: ../assets/blog/secure-decent-delta.png
+image: /assets/blog/secure-decent-delta.png
 com_id: 112542680762630841
 ---
 
-<img src="../assets/blog/2024-05-create-profile.jpg" width="200px" style="float: right; margin-left:.5em; margin-bottom:.2em;" />
+<img src="/assets/blog/2024-05-create-profile.jpg" width="200px" style="float: right; margin-left:.5em; margin-bottom:.2em;" />
 نقطه عطف مهمی در بیش از ۶ سال تاریخ پروژه ما:
 با نسخه‌های در حال انتشار اپ ۱٫۴۶ می‌توانید بدون آدرس ایمیل از پیش موجود شروع به چت کنید.
 فقط نامی بدهید و سپس «Agree and continue» را بزنید
 تا پروفایل چت با [سرور پیش‌فرض chatmail](https://nine.testrun.org/privacy.html) بسازید.
-یا به [سرورهای chatmail](../chatmail) دیگر سر بزنید و روی دعوت در صفحه اصلیشان بزنید.
+یا به [سرورهای chatmail](/chatmail) دیگر سر بزنید و روی دعوت در صفحه اصلیشان بزنید.
 
 عالی، پروفایل چت جدید در چند ثانیه، اما حالا چه؟
 
@@ -24,7 +24,7 @@ com_id: 112542680762630841
 
 ## برقراری تماس با بات‌های چت و «DeltaFans»
 
-<img src="../assets/blog/2024-05-public-bot-avatar.png" width="100px" style="float: right; margin-left:.5em; margin-bottom:.2em;" />
+<img src="/assets/blog/2024-05-public-bot-avatar.png" width="100px" style="float: right; margin-left:.5em; margin-bottom:.2em;" />
 
 می‌توانید روی «لینک‌های دعوت» روی دستگاهی که Delta Chat نصب است بزنید مثل موارد زیر:
 
@@ -35,7 +35,7 @@ com_id: 112542680762630841
   تا اپ وب کوچکی دریافت کنید برای دیدن و شروع تعامل با انتخابی از بات‌های بیشتر.
   خیالتان راحت باشد، ChatGPT داخلش نیست ;)
 
-<img src="../assets/blog/2024-05-deltafans.jpg" width="100px" style="float: right; margin-left:.5em; margin-bottom:.2em;" />
+<img src="/assets/blog/2024-05-deltafans.jpg" width="100px" style="float: right; margin-left:.5em; margin-bottom:.2em;" />
 
 - اگر ماجراجوتر هستید می‌توانید با [Delta
   Fans](https://i.delta.chat/#B9311CB912B04BBD2977327C53FAAF34FDAAADF4&a=deltafans%40nine.testrun.org&n=DeltaFans&i=s-x3ZriWiET&s=qebTBni-pbN) تماس بگیرید؛ پروفایل چت «جامعه» بسیار-آزمایشی
@@ -67,8 +67,8 @@ com_id: 112542680762630841
   که به شما اجازه می‌دهد به هر عضو گروه پیام بدهید.
 
 
-<img src="../assets/blog/2023-11-qr-scan.jpg" style="width:160px; clear:both; margin-left:.5em; margin-bottom:.2em;" />
-<img src="../assets/blog/green-checkmark.svg" width="140" style="margin-left:1em;" />
+<img src="/assets/blog/2023-11-qr-scan.jpg" style="width:160px; clear:both; margin-left:.5em; margin-bottom:.2em;" />
+<img src="/assets/blog/green-checkmark.svg" width="140" style="margin-left:1em;" />
 
 توجه کنید که راه‌اندازی چت‌های امن در شبکه‌های mesh جنگل بارانی آمازون
 یا در مناطقی که از اینترنت گسترده‌تر قطع شده‌اند هم کاملاً کار می‌کند.
@@ -77,7 +77,7 @@ com_id: 112542680762630841
 
 ## جدید: معرفی مخاطب به طرف‌های چت
 
-<img src="../assets/blog/2024-05-vcard2.png" style="width:250px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" />
+<img src="/assets/blog/2024-05-vcard2.png" style="width:250px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" />
 
 با نسخه‌های ۱٫۴۶ اکنون می‌توانید مخاطبی را به پیام چت «پیوست» کنید
 و هر گیرنده‌ای می‌تواند روی آن بزند تا چت با مخاطب پیوست‌شده را شروع کند.
@@ -89,7 +89,7 @@ com_id: 112542680762630841
 
 ## جدید: اعلان‌های push فوری برای اندروید
 
-<img src="../assets/blog/2024-05-alice-noti.jpg" style="width:200px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" />
+<img src="/assets/blog/2024-05-alice-noti.jpg" style="width:200px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" />
 
 تحویل فوری پیام از طریق اعلان‌های push نه فقط
 برای iOS بلکه اکنون برای دستگاه‌های اندروید هم در دسترس است،
@@ -100,7 +100,7 @@ com_id: 112542680762630841
 
 ## پروفایل‌های چت: روی دستگاهتان و در دستتان
 
-<img src="../assets/blog/2024-05-create-profile.jpg" style="width:200px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" />
+<img src="/assets/blog/2024-05-create-profile.jpg" style="width:200px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" />
 
 Delta Chat داده را در سرورهای ایمیل ذخیره یا نگه نمی‌دارد
 بلکه فقط از آن‌ها برای انتقال موقت پیام استفاده می‌کند.
@@ -123,7 +123,7 @@ Delta Chat داده را در سرورهای ایمیل ذخیره یا نگه �
 
 ## آیا به ایمیل کلاسیک پشت کرده‌ایم؟
 
-<img src="../assets/logos/chatmail.png" style="width:200px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" />
+<img src="/assets/logos/chatmail.png" style="width:200px; float:right; clear:both; margin-left:.5em; margin-bottom:.2em;" />
 
 نه.
 

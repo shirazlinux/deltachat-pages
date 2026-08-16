@@ -1,6 +1,7 @@
 ---
 title: دلتاچت، پیام‌رسان غیرمتمرکز و امن
 lang: fa
+permalink: /
 ---
 
 # دلتاچت یک اپلیکیشن پیام‌رسان غیرمتمرکز و امن است {#homepage-heading}
@@ -16,41 +17,41 @@ lang: fa
 👉 نرم‌افزار [آ](https://en.wikipedia.org/wiki/Free_software)[زاد و متن‌باز](https://en.wikipedia.org/wiki/Open-source_software)، بر پایه [استانداردهای اینترنت](https://github.com/deltachat/deltachat-core-rust/blob/master/standards.md)، بدون [xkcd927](https://xkcd.com/927/) :)
 
 <div>
-<a href="../assets/home/screenshots/android1.png">
+<a href="/assets/home/screenshots/android1.png">
 <picture>
-<source srcset="../assets/home/screenshots/android1-thumbnail.webp" type="image/webp" />
-<source srcset="../assets/home/screenshots/android1-thumbnail.png" type="image/png" />
-<img src="../assets/home/screenshots/android1-thumbnail.png" width="136" height="242" style="float: left; display: block;" alt="تصویر دلتاچت در اندروید، فهرست چت‌ها" />
+<source srcset="/assets/home/screenshots/android1-thumbnail.webp" type="image/webp" />
+<source srcset="/assets/home/screenshots/android1-thumbnail.png" type="image/png" />
+<img src="/assets/home/screenshots/android1-thumbnail.png" width="136" height="242" style="float: left; display: block;" alt="تصویر دلتاچت در اندروید، فهرست چت‌ها" />
 </picture>
 </a>
 </div>
 
 <div>
-<a href="../assets/home/screenshots/android2.png">
+<a href="/assets/home/screenshots/android2.png">
 <picture>
-<source srcset="../assets/home/screenshots/android2-thumbnail.webp" type="image/webp" />
-<source srcset="../assets/home/screenshots/android2-thumbnail.png" type="image/png" />
-<img src="../assets/home/screenshots/android2-thumbnail.png" width="136" height="242" style="float: left; display: block;" alt="تصویر دلتاچت در اندروید، یک چت" />
+<source srcset="/assets/home/screenshots/android2-thumbnail.webp" type="image/webp" />
+<source srcset="/assets/home/screenshots/android2-thumbnail.png" type="image/png" />
+<img src="/assets/home/screenshots/android2-thumbnail.png" width="136" height="242" style="float: left; display: block;" alt="تصویر دلتاچت در اندروید، یک چت" />
 </picture>
 </a>
 </div>
 
 <div>
-<a href="../assets/home/screenshots/desktop.png">
+<a href="/assets/home/screenshots/desktop.png">
 <picture>
-<source srcset="../assets/home/screenshots/desktop-thumbnail.webp" type="image/webp" />
-<source srcset="../assets/home/screenshots/desktop-thumbnail.png" type="image/png" />
-<img src="../assets/home/screenshots/desktop-thumbnail.png" width="305" height="242" style="float:left;" alt="تصویر دلتاچت در دسکتاپ" />
+<source srcset="/assets/home/screenshots/desktop-thumbnail.webp" type="image/webp" />
+<source srcset="/assets/home/screenshots/desktop-thumbnail.png" type="image/png" />
+<img src="/assets/home/screenshots/desktop-thumbnail.png" width="305" height="242" style="float:left;" alt="تصویر دلتاچت در دسکتاپ" />
 </picture>
 </a>
 </div>
 
 <div>
-<a href="../assets/home/screenshots/ios.png">
+<a href="/assets/home/screenshots/ios.png">
 <picture>
-<source srcset="../assets/home/screenshots/ios-thumbnail.webp" type="image/webp" />
-<source srcset="../assets/home/screenshots/ios-thumbnail.png" type="image/png" />
-<img src="../assets/home/screenshots/ios.png" width="124" height="242" alt="تصویر دلتاچت در iOS" />
+<source srcset="/assets/home/screenshots/ios-thumbnail.webp" type="image/webp" />
+<source srcset="/assets/home/screenshots/ios-thumbnail.png" type="image/png" />
+<img src="/assets/home/screenshots/ios.png" width="124" height="242" alt="تصویر دلتاچت در iOS" />
 </picture>
 </a>
 </div>

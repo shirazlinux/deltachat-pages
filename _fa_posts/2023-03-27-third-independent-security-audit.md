@@ -1,14 +1,14 @@
 ---
 title: خبرهای خوب از حسابرسی‌های امنیتی، گذشته و حال
 author: missytake, holga
-image: ../assets/blog/2022-07-14-microscope-delta-chat-security-audit.jpg
+image: /assets/blog/2022-07-14-microscope-delta-chat-security-audit.jpg
 com_id: 110096123048962714
 date: 2023-03-27
 ---
 
 اگر می‌خواهید بدانید پیاده‌سازی پیام‌رسانی هسته Delta Chat و راهنماهای سرور چقدر امن‌اند،
 ممکن است به بیانیه خلاصه
-از [حسابرسی امنیتی مستقل اخیر توسط Cure53](../assets/blog/MER-01-report.pdf) علاقه‌مند باشید:
+از [حسابرسی امنیتی مستقل اخیر توسط Cure53](/assets/blog/MER-01-report.pdf) علاقه‌مند باشید:
 
 > ... پس از تکمیل این بررسی احساس مثبتی،
 > به‌ویژه در ارتباط با رمزنگاری قوی SSL/TLS، سرور ایمیل،
