@@ -1,0 +1,259 @@
+/* Iranian / Persian skin for deltachat.ir
+   Brand colors from the Delta Chat logo: #364e59, #566a73, #77888f, #159957 */
+
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("/fonts/vazirmatn/Vazirmatn-Regular.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("/fonts/vazirmatn/Vazirmatn-Medium.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("/fonts/vazirmatn/Vazirmatn-SemiBold.woff2") format("woff2");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Vazirmatn";
+    src: url("/fonts/vazirmatn/Vazirmatn-Bold.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --dc-ink: #364e59;
+    --dc-slate: #566a73;
+    --dc-mist: #77888f;
+    --dc-green: #159957;
+    --dc-link: #1e6bb8;
+    --ir-paper: #f4efe4;
+    --ir-cream: #fffdf8;
+    --ir-saffron: #c9a227;
+    --ir-text: #243036;
+    --ir-muted: #5c6770;
+}
+
+html[dir="rtl"] body,
+html[lang="fa"] body {
+    font-family: "Vazirmatn", Tahoma, sans-serif;
+    color: var(--ir-text);
+    background: var(--ir-paper);
+    line-height: 1.85;
+    font-size: 1.02rem;
+}
+
+html[dir="rtl"] nav,
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] h4,
+html[dir="rtl"] h5,
+html[dir="rtl"] h6 {
+    font-family: "Vazirmatn", Tahoma, sans-serif;
+}
+
+html[dir="rtl"] header nav,
+html[dir="rtl"] nav {
+    direction: rtl !important;
+    margin-bottom: 0;
+    padding: 0.85rem 1.1rem;
+    background-color: var(--dc-ink);
+    background-image: linear-gradient(115deg, #4a626e 0%, var(--dc-ink) 55%, #2a3d46 100%);
+    box-shadow: 0 2px 12px rgba(54, 78, 89, 0.28);
+    border-bottom: 3px solid var(--ir-saffron);
+}
+
+html[dir="rtl"] nav ul {
+    direction: rtl !important;
+    gap: 0.35rem 0.55rem;
+}
+
+html[dir="rtl"] nav li a {
+    color: #fff;
+    font-weight: 500;
+    font-size: 0.98rem;
+    padding: 0.4em 0.75em;
+    border-radius: 999px;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+html[dir="rtl"] nav li a:hover,
+html[dir="rtl"] nav li a:focus {
+    background: rgba(255, 255, 255, 0.14);
+    text-decoration: none;
+    color: #fff;
+}
+
+html[dir="rtl"] nav li[aria-hidden="true"] a {
+    padding: 0.15em 0.45em 0.15em 0.15em;
+    gap: 0.4em;
+}
+
+html[dir="rtl"] nav .brand-name {
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.05rem;
+    letter-spacing: 0;
+}
+
+html[dir="rtl"] main {
+    background: var(--ir-cream);
+    margin: 1.4rem auto 2rem;
+    padding: 1.6rem 1.4rem 2rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 28px rgba(54, 78, 89, 0.08);
+    border: 1px solid rgba(54, 78, 89, 0.08);
+}
+
+@media only screen and (min-width: 640px) {
+    html[dir="rtl"] main {
+        width: min(86%, 820px);
+        min-width: 0;
+        max-width: 820px;
+        padding: 2.1rem 2.2rem 2.4rem;
+    }
+}
+
+html[dir="rtl"] h1,
+html[dir="rtl"] h2 {
+    color: var(--dc-ink);
+    font-weight: 700;
+    line-height: 1.55;
+}
+
+html[dir="rtl"] h1 {
+    font-size: 1.7rem;
+}
+
+html[dir="rtl"] #homepage-heading {
+    font-size: 1.85rem;
+    margin-top: 0.2em;
+}
+
+html[dir="rtl"] h3,
+html[dir="rtl"] h4 {
+    color: var(--dc-green);
+    font-weight: 600;
+}
+
+html[dir="rtl"] a,
+html[dir="rtl"] a:visited {
+    color: #176a96;
+}
+
+html[dir="rtl"] a:hover {
+    color: var(--dc-ink);
+}
+
+html[dir="rtl"] .cta-button,
+html[dir="rtl"] .cta-button:hover,
+html[dir="rtl"] .cta-button:visited {
+    background: linear-gradient(120deg, #4d6873, var(--dc-ink));
+    border: 0;
+    border-bottom: 3px solid var(--ir-saffron);
+    border-radius: 10px;
+    padding: 0.7em 1.5em;
+    font-family: "Vazirmatn", Tahoma, sans-serif;
+    font-weight: 700;
+    font-size: 1.05rem;
+    box-shadow: 0 6px 16px rgba(54, 78, 89, 0.22);
+}
+
+html[dir="rtl"] footer {
+    margin: 0;
+    border-top: 0;
+    background: var(--dc-ink);
+    color: #d5dde1;
+    padding: 1.6rem 1.2rem 2.2rem;
+}
+
+html[dir="rtl"] footer a,
+html[dir="rtl"] footer a:visited {
+    color: #e8eef1;
+}
+
+html[dir="rtl"] footer a:hover {
+    color: #f3d56b;
+}
+
+html[dir="rtl"] .socials {
+    margin-top: 0.8em;
+    justify-content: center;
+}
+
+html[dir="rtl"] p.blogdate {
+    font-style: normal;
+    color: var(--ir-muted);
+}
+
+html[dir="rtl"] .post-box {
+    background: #fff;
+    border: 1px solid rgba(54, 78, 89, 0.1);
+    border-radius: 12px;
+    padding: 1rem 1.1rem 0.4rem;
+    margin-bottom: 1.2rem;
+}
+
+html[dir="rtl"] blockquote {
+    background: #f3f7f4;
+    border: 0;
+    border-right: 4px solid var(--dc-green);
+    border-radius: 0 10px 10px 0;
+    padding: 0.7em 1em;
+    font-style: normal;
+}
+
+html[dir="rtl"] code,
+html[dir="rtl"] pre {
+    font-size: 0.92em;
+    border-radius: 8px;
+}
+
+html[dir="rtl"] table th {
+    text-align: right;
+    background: #e7eef0;
+    color: var(--dc-ink);
+}
+
+html[dir="rtl"] .download-content div.box {
+    background: #fff;
+    background-image: none;
+    border: 1px solid rgba(54, 78, 89, 0.12);
+    border-radius: 12px;
+    padding: 0.9rem 1rem 1rem;
+}
+
+html[dir="rtl"] .download-content div.box div.title {
+    color: var(--dc-ink);
+    font-weight: 700;
+    font-family: "Vazirmatn", Tahoma, sans-serif;
+}
+
+html[dir="rtl"] .download-content div.box div.buttons a:not(.img-badge) {
+    background: var(--dc-ink);
+    border-color: var(--dc-ink);
+    border-radius: 8px;
+    font-family: "Vazirmatn", Tahoma, sans-serif;
+}
+
+html[dir="rtl"] #homepage-heading ~ p {
+    font-size: 1.12em;
+}
+
+html[dir="rtl"] #toc,
+html[dir="rtl"] .toc {
+    background: #f3f7f4;
+    border-right: 3px solid var(--dc-green);
+    border-radius: 0 10px 10px 0;
+    padding: 0.8em 1em;
+}
