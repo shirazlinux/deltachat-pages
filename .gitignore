@@ -17,3 +17,6 @@ vendor/bundle
 
 # Nix output.
 result
+
+# Accidental nested extract; do not publish
+/deltachat-pages/
