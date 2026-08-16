@@ -97,24 +97,29 @@
   }
 
   function revealOnScroll() {
-    var nodes = document.querySelectorAll("main .post-box, main h1, main h2, .download-content .box");
-    if (!("IntersectionObserver" in window) || !nodes.length) {
-      nodes.forEach(function (n) { n.classList.add("is-visible"); });
+    var nodes = document.querySelectorAll("main .post-box, .download-content .box");
+    if (!nodes.length) return;
+    function show(n) { n.classList.add("is-visible"); }
+    if (!("IntersectionObserver" in window)) {
+      nodes.forEach(show);
       return;
     }
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
+          show(entry.target);
           io.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.08, rootMargin: "0px 0px -24px 0px" });
+    }, { threshold: 0.04, rootMargin: "40px 0px" });
     nodes.forEach(function (n, i) {
       n.classList.add("reveal");
-      n.style.setProperty("--delay", (Math.min(i, 8) * 60) + "ms");
+      n.style.setProperty("--delay", (Math.min(i, 8) * 50) + "ms");
       io.observe(n);
     });
+    setTimeout(function () {
+      nodes.forEach(show);
+    }, 500);
   }
 
   document.documentElement.classList.add("js");

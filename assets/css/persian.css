@@ -414,10 +414,9 @@ html[dir="rtl"] footer a {
     transition: color 0.2s ease, transform 0.2s ease;
 }
 
-html[dir="rtl"] .reveal {
+html.js[dir="rtl"] .reveal:not(.is-visible) {
     opacity: 0;
     transform: translateY(16px);
-    animation: none;
 }
 
 html[dir="rtl"] .reveal.is-visible {
